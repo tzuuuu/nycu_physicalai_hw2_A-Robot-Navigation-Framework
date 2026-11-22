@@ -29,7 +29,7 @@ def main():
     #   colors: shape (N, 3), RGB in [0, 255]. See semantic_color for the table.
     #
     # Hints: You can start by dropping the ceiling and the floor points, and drop stray points that are not
-    # really obstacles.
+    # really obstacles. 
 
     # 實作原理：
     # 1. 依語意顏色移除 floor、ceiling 與未標註(黑色)的點，它們不是導航障礙物。
