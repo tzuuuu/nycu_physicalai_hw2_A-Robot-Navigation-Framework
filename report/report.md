@@ -241,7 +241,9 @@ Each candidate edge is measured for three properties, matching F1 to F3. `measur
 
 The obstacle set is the KD-tree built in Section 2.3.2. `edge_clearance` (lines 156–169) takes a point every 1 cm along the edge, queries the distance from each point to the nearest obstacle, and takes the minimum.
 
-Because gaps remain between the sample points, the true minimum distance can be smaller than the measured value by at most half a sampling interval. The recorded value is therefore reduced by 0.5 cm, which guarantees that the clearance in the record never overestimates the real distance.
+Because gaps remain between the sample points, the true minimum distance can be smaller than the measured value by at most half a sampling interval. The recorded value is therefore reduced by 0.5 cm, which guarantees that the clearance in the record never overestimates the real distance. For an edge from $a$ to $b$ with sampling interval $\Delta = 0.01$ m, the recorded clearance is
+
+$$c(e) = \max\left(0,\; \min_{k = 0, \dots, n} \; \min_{o \in O} \lVert p_k - o \rVert - \frac{\Delta}{2}\right), \qquad p_k = a + \frac{k}{n}(b - a), \qquad n = \left\lceil \frac{\lVert b - a \rVert}{\Delta} \right\rceil$$
 
 ##### Restricted Zones
 
@@ -256,10 +258,16 @@ Both tests are combined in `segment_enters_polygon` (lines 231–237). Every zon
 
 A personal space is an egg shape that differs in front of and behind the person, and it is also tested exactly (`segment_enters_personal_space`, lines 249–282):
 
-1. Transform the edge into the person's frame and parameterise positions along the edge by t (0 to 1); the forward coordinate α and the lateral coordinate β are then linear functions of t.
-2. Split the edge at α = 0 (directly beside the person) into a front piece and a back piece; each piece uses only one radius, the front radius f or the back radius b.
-3. On each piece, the egg test (α/ρ)² + (β/s)² is a quadratic function of t, so its minimum over the interval can be computed directly.
-4. If the minimum on any piece is ≤ 1, the edge enters the personal space.
+1. Transform the edge into the person's frame and parameterise positions along the edge by $t \in [0, 1]$; the forward coordinate $\alpha$ and the lateral coordinate $\beta$ are then linear functions of $t$:
+
+    $$\alpha(t) = \alpha_0 + \alpha_1 t, \qquad \beta(t) = \beta_0 + \beta_1 t$$
+
+2. Split the edge at $\alpha = 0$ (directly beside the person) into a front piece and a back piece; each piece uses only one radius, $\rho = f$ in front of the person or $\rho = b$ behind.
+3. On each piece $[t_{lo}, t_{hi}]$, the egg test is a quadratic function of $t$, so its minimum over the interval can be computed directly from the vertex:
+
+    $$g(t) = \left(\frac{\alpha(t)}{\rho}\right)^2 + \left(\frac{\beta(t)}{s}\right)^2 = A t^2 + B t + C, \qquad t^{*} = \min\left(\max\left(-\frac{B}{2A},\, t_{lo}\right),\, t_{hi}\right)$$
+
+4. If $\min\{g(t_{lo}),\, g(t_{hi}),\, g(t^{*})\} \le 1$ on any piece, the edge enters the personal space.
 
 This method cannot miss an edge that only grazes the edge of the egg because of a sampling interval.
 
