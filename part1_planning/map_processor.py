@@ -61,7 +61,7 @@ def main():
     real_floor = floor_mask & (y < floor_y + MISLABELED_FLOOR_M)
     structural = real_floor | is_class("ceiling") | unknown
 
-    # 目標類別：從 testcases.json 讀取，不論高度都保留。
+    # 目標類別：從 testcases.json 讀取；只豁免「地板上方 10 cm」的下限 (保留 rug)，仍受身高上限限制。
     with open(paths.TESTCASES) as handle:
         goal_names = {case["goal_object"] for case in json.load(handle)["cases"]}
     goal_mask = np.zeros(len(colors), dtype=bool)
