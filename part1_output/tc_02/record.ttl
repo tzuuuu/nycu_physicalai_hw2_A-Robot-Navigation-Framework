@@ -1,0 +1,3801 @@
+@prefix hw2: <http://taica.course/hw2/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+hw2:edge_0 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_2 ;
+    hw2:hasStartNode hw2:node_0 ;
+    hw2:obstacleClearance 5.612667e-01 .
+
+hw2:edge_1 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_3 ;
+    hw2:hasStartNode hw2:node_2 ;
+    hw2:obstacleClearance 7.730428e-01 .
+
+hw2:edge_10 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_12 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_100 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_102 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 1.395418e-02 .
+
+hw2:edge_101 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_103 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 3.062521e-03 .
+
+hw2:edge_102 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_104 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 2.428703e-02 .
+
+hw2:edge_103 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_105 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 3.338694e-02 .
+
+hw2:edge_104 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_106 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 4.915872e-03 .
+
+hw2:edge_105 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_107 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 1.437618e-02 .
+
+hw2:edge_106 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_108 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 2.352483e-03 .
+
+hw2:edge_107 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_109 ;
+    hw2:hasStartNode hw2:node_4 ;
+    hw2:obstacleClearance 4.531193e-01 .
+
+hw2:edge_108 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_110 ;
+    hw2:hasStartNode hw2:node_71 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_109 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_111 ;
+    hw2:hasStartNode hw2:node_67 ;
+    hw2:obstacleClearance 5.0628e-01 .
+
+hw2:edge_11 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_13 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.899808e-03 .
+
+hw2:edge_110 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_112 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 2.758242e-01 .
+
+hw2:edge_111 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_113 ;
+    hw2:hasStartNode hw2:node_112 ;
+    hw2:obstacleClearance 4.920975e-03 .
+
+hw2:edge_112 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_114 ;
+    hw2:hasStartNode hw2:node_112 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_113 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_115 ;
+    hw2:hasStartNode hw2:node_112 ;
+    hw2:obstacleClearance 2.585795e-01 .
+
+hw2:edge_114 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_116 ;
+    hw2:hasStartNode hw2:node_3 ;
+    hw2:obstacleClearance 6.500594e-01 .
+
+hw2:edge_115 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_117 ;
+    hw2:hasStartNode hw2:node_112 ;
+    hw2:obstacleClearance 2.807481e-01 .
+
+hw2:edge_116 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_118 ;
+    hw2:hasStartNode hw2:node_115 ;
+    hw2:obstacleClearance 4.365916e-01 .
+
+hw2:edge_117 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_119 ;
+    hw2:hasStartNode hw2:node_118 ;
+    hw2:obstacleClearance 5.206314e-01 .
+
+hw2:edge_118 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_120 ;
+    hw2:hasStartNode hw2:node_4 ;
+    hw2:obstacleClearance 1.426404e-01 .
+
+hw2:edge_119 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_121 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.85492e-01 .
+
+hw2:edge_12 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_14 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.183391e-01 .
+
+hw2:edge_120 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_122 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.501597e-01 .
+
+hw2:edge_121 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_123 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 7.364342e-02 .
+
+hw2:edge_122 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_124 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.052138e-01 .
+
+hw2:edge_123 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_125 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 6.982692e-02 .
+
+hw2:edge_124 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_126 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.028877e-01 .
+
+hw2:edge_125 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_127 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 5.124222e-02 .
+
+hw2:edge_126 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_128 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.052138e-01 .
+
+hw2:edge_127 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_129 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.217899e-01 .
+
+hw2:edge_128 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_130 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.452055e-01 .
+
+hw2:edge_129 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_131 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 2.669429e-01 .
+
+hw2:edge_13 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_15 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_130 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_132 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 1.252906e-02 .
+
+hw2:edge_131 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_133 ;
+    hw2:hasStartNode hw2:node_58 ;
+    hw2:obstacleClearance 9.822446e-03 .
+
+hw2:edge_132 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_134 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_133 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_135 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 1.042569e-02 .
+
+hw2:edge_134 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_136 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_135 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_137 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 3.598472e-03 .
+
+hw2:edge_136 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_138 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_137 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_139 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_138 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_140 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_139 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_141 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 7.325004e-03 .
+
+hw2:edge_14 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_16 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 2.163125e-01 .
+
+hw2:edge_140 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_142 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 7.383971e-05 .
+
+hw2:edge_141 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_143 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 4.086386e-04 .
+
+hw2:edge_142 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_144 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 6.379465e-03 .
+
+hw2:edge_143 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_145 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_144 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_146 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_145 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_147 ;
+    hw2:hasStartNode hw2:node_111 ;
+    hw2:obstacleClearance 5.69951e-01 .
+
+hw2:edge_146 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_148 ;
+    hw2:hasStartNode hw2:node_92 ;
+    hw2:obstacleClearance 4.23634e-01 .
+
+hw2:edge_147 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_149 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.451922e-01 .
+
+hw2:edge_148 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_150 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 2.669429e-01 .
+
+hw2:edge_149 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_151 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.180939e-01 .
+
+hw2:edge_15 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_17 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.380542e-03 .
+
+hw2:edge_150 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_152 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_151 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_153 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_152 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_154 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 1.6855e-03 .
+
+hw2:edge_153 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_155 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 4.381074e-03 .
+
+hw2:edge_154 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_156 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_155 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_157 ;
+    hw2:hasStartNode hw2:node_71 ;
+    hw2:obstacleClearance 1.103491e-01 .
+
+hw2:edge_156 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_158 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.349598e-01 .
+
+hw2:edge_157 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_159 ;
+    hw2:hasStartNode hw2:node_3 ;
+    hw2:obstacleClearance 6.526502e-01 .
+
+hw2:edge_158 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_160 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_159 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_161 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 1.430156e-03 .
+
+hw2:edge_16 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_18 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.351653e-03 .
+
+hw2:edge_160 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_162 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_161 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_163 ;
+    hw2:hasStartNode hw2:node_112 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_162 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_164 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 2.821282e-01 .
+
+hw2:edge_163 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_165 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 2.071134e-03 .
+
+hw2:edge_164 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_166 ;
+    hw2:hasStartNode hw2:node_23 ;
+    hw2:obstacleClearance 4.799648e-01 .
+
+hw2:edge_165 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_167 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 1.085605e-04 .
+
+hw2:edge_166 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_168 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.918763e-01 .
+
+hw2:edge_167 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_169 ;
+    hw2:hasStartNode hw2:node_150 ;
+    hw2:obstacleClearance 2.599325e-01 .
+
+hw2:edge_168 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_170 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_169 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_171 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_17 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_19 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 7.10731e-03 .
+
+hw2:edge_170 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_172 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_171 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_173 ;
+    hw2:hasStartNode hw2:node_115 ;
+    hw2:obstacleClearance 4.365916e-01 .
+
+hw2:edge_172 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_174 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 2.841648e-04 .
+
+hw2:edge_173 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_175 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 5.964527e-04 .
+
+hw2:edge_174 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_176 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 2.25013e-01 .
+
+hw2:edge_175 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_177 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 6.247213e-04 .
+
+hw2:edge_176 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_178 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_177 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_179 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 2.021488e-03 .
+
+hw2:edge_178 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_180 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_179 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_181 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_18 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_20 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 9.737072e-02 .
+
+hw2:edge_180 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_182 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_181 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_183 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_182 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_184 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.891025e-01 .
+
+hw2:edge_183 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_185 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_184 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_186 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 1.766661e-02 .
+
+hw2:edge_185 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_187 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_186 a hw2:Edge ;
+    hw2:entersRestrictedZone hw2:zone_kitchen ;
+    hw2:hasEndNode hw2:node_188 ;
+    hw2:hasStartNode hw2:node_173 ;
+    hw2:obstacleClearance 5.243293e-01 .
+
+hw2:edge_187 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_189 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 3.596097e-03 .
+
+hw2:edge_188 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_190 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_189 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_191 ;
+    hw2:hasStartNode hw2:node_71 ;
+    hw2:obstacleClearance 1.042214e-01 .
+
+hw2:edge_19 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_21 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.009792e-01 .
+
+hw2:edge_190 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_192 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 1.639006e-02 .
+
+hw2:edge_191 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_193 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 7.093348e-03 .
+
+hw2:edge_192 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_194 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.274394e-01 .
+
+hw2:edge_193 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_195 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 3.850547e-04 .
+
+hw2:edge_194 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_196 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 6.817738e-03 .
+
+hw2:edge_195 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_197 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_196 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_198 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_197 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_199 ;
+    hw2:hasStartNode hw2:node_4 ;
+    hw2:obstacleClearance 2.748839e-01 .
+
+hw2:edge_198 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_200 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 8.159807e-03 .
+
+hw2:edge_199 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_201 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_2 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_4 ;
+    hw2:hasStartNode hw2:node_3 ;
+    hw2:obstacleClearance 5.106256e-01 .
+
+hw2:edge_20 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_22 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_200 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_202 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 4.54385e-03 .
+
+hw2:edge_201 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_203 ;
+    hw2:hasStartNode hw2:node_0 ;
+    hw2:obstacleClearance 4.273182e-01 .
+
+hw2:edge_202 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_204 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.309241e-01 .
+
+hw2:edge_203 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_205 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_204 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_206 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_205 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_207 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.789203e-01 .
+
+hw2:edge_206 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_208 ;
+    hw2:hasStartNode hw2:node_199 ;
+    hw2:obstacleClearance 1.943714e-01 .
+
+hw2:edge_207 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_209 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 1.846389e-01 .
+
+hw2:edge_208 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_210 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 4.018043e-03 .
+
+hw2:edge_209 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_211 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_21 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_23 ;
+    hw2:hasStartNode hw2:node_11 ;
+    hw2:obstacleClearance 4.799648e-01 .
+
+hw2:edge_210 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_212 ;
+    hw2:hasStartNode hw2:node_119 ;
+    hw2:obstacleClearance 2.525765e-01 .
+
+hw2:edge_211 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_213 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 1.096664e-03 .
+
+hw2:edge_212 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_214 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_213 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_215 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 5.546193e-03 .
+
+hw2:edge_214 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_216 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_215 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_217 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 4.544372e-04 .
+
+hw2:edge_216 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_218 ;
+    hw2:hasStartNode hw2:node_118 ;
+    hw2:obstacleClearance 4.07516e-01 .
+
+hw2:edge_217 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_219 ;
+    hw2:hasStartNode hw2:node_199 ;
+    hw2:obstacleClearance 2.145585e-01 .
+
+hw2:edge_218 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_220 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 5.439668e-03 .
+
+hw2:edge_219 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_221 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 6.747291e-03 .
+
+hw2:edge_22 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_24 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.380542e-03 .
+
+hw2:edge_220 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_222 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_221 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_223 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 2.825017e-03 .
+
+hw2:edge_222 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_224 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 7.83363e-04 .
+
+hw2:edge_223 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_225 ;
+    hw2:hasStartNode hw2:node_199 ;
+    hw2:obstacleClearance 1.06666e-01 .
+
+hw2:edge_224 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_226 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_225 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_227 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_226 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_228 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 2.599325e-01 .
+
+hw2:edge_227 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_229 ;
+    hw2:hasStartNode hw2:node_118 ;
+    hw2:obstacleClearance 7.293064e-01 .
+
+hw2:edge_228 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_230 ;
+    hw2:hasStartNode hw2:node_115 ;
+    hw2:obstacleClearance 4.365916e-01 .
+
+hw2:edge_229 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_231 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 3.251488e-03 .
+
+hw2:edge_23 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_25 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 2.340338e-03 .
+
+hw2:edge_230 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_232 ;
+    hw2:hasStartNode hw2:node_203 ;
+    hw2:obstacleClearance 1.377273e-01 .
+
+hw2:edge_231 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_233 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_232 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_234 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_233 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_235 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 6.900846e-03 .
+
+hw2:edge_234 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_236 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_235 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_237 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 2.31187e-01 .
+
+hw2:edge_236 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_238 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 5.991107e-04 .
+
+hw2:edge_237 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_239 ;
+    hw2:hasStartNode hw2:node_228 ;
+    hw2:obstacleClearance 1.402676e-01 .
+
+hw2:edge_238 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_240 ;
+    hw2:hasStartNode hw2:node_228 ;
+    hw2:obstacleClearance 3.5193e-01 .
+
+hw2:edge_239 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_241 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 4.605092e-04 .
+
+hw2:edge_24 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_26 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_240 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_242 ;
+    hw2:hasStartNode hw2:node_169 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_241 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_243 ;
+    hw2:hasStartNode hw2:node_240 ;
+    hw2:obstacleClearance 5.037603e-01 .
+
+hw2:edge_242 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_244 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 2.04877e-04 .
+
+hw2:edge_243 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_245 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_244 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_246 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_245 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_247 ;
+    hw2:hasStartNode hw2:node_199 ;
+    hw2:obstacleClearance 2.027926e-01 .
+
+hw2:edge_246 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_248 ;
+    hw2:hasStartNode hw2:node_117 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_247 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_249 ;
+    hw2:hasStartNode hw2:node_243 ;
+    hw2:obstacleClearance 6.100385e-01 .
+
+hw2:edge_248 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_250 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 4.802954e-04 .
+
+hw2:edge_249 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_251 ;
+    hw2:hasStartNode hw2:node_199 ;
+    hw2:obstacleClearance 2.214246e-01 .
+
+hw2:edge_25 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_27 ;
+    hw2:hasStartNode hw2:node_2 ;
+    hw2:obstacleClearance 7.730428e-01 .
+
+hw2:edge_250 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_252 ;
+    hw2:hasStartNode hw2:node_249 ;
+    hw2:obstacleClearance 6.966466e-01 .
+
+hw2:edge_251 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_253 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 2.585214e-03 .
+
+hw2:edge_252 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_254 ;
+    hw2:hasStartNode hw2:node_252 ;
+    hw2:obstacleClearance 3.646437e-01 .
+
+hw2:edge_253 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_255 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 3.422694e-01 .
+
+hw2:edge_254 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_256 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 1.843109e-02 .
+
+hw2:edge_255 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_257 ;
+    hw2:hasStartNode hw2:node_243 ;
+    hw2:obstacleClearance 4.760393e-01 .
+
+hw2:edge_256 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_258 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_257 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_259 ;
+    hw2:hasStartNode hw2:node_254 ;
+    hw2:obstacleClearance 1.161665e-01 .
+
+hw2:edge_258 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_260 ;
+    hw2:hasStartNode hw2:node_254 ;
+    hw2:obstacleClearance 8.630601e-02 .
+
+hw2:edge_259 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_261 ;
+    hw2:hasStartNode hw2:node_254 ;
+    hw2:obstacleClearance 3.646437e-01 .
+
+hw2:edge_26 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_28 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 7.474392e-05 .
+
+hw2:edge_260 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_262 ;
+    hw2:hasStartNode hw2:node_252 ;
+    hw2:obstacleClearance 6.966466e-01 .
+
+hw2:edge_261 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_263 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_262 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_264 ;
+    hw2:hasStartNode hw2:node_261 ;
+    hw2:obstacleClearance 3.541568e-01 .
+
+hw2:edge_263 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_265 ;
+    hw2:hasStartNode hw2:node_262 ;
+    hw2:obstacleClearance 7.927846e-01 .
+
+hw2:edge_264 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_266 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_265 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_267 ;
+    hw2:hasStartNode hw2:node_264 ;
+    hw2:obstacleClearance 2.10945e-01 .
+
+hw2:edge_266 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_268 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 4.332654e-04 .
+
+hw2:edge_267 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_269 ;
+    hw2:hasStartNode hw2:node_265 ;
+    hw2:obstacleClearance 8.164487e-01 .
+
+hw2:edge_268 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_270 ;
+    hw2:hasStartNode hw2:node_199 ;
+    hw2:obstacleClearance 2.05399e-01 .
+
+hw2:edge_269 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_271 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 3.620224e-04 .
+
+hw2:edge_27 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_29 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 5.914324e-03 .
+
+hw2:edge_270 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_272 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 1.087152e-03 .
+
+hw2:edge_271 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_273 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_272 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_274 ;
+    hw2:hasStartNode hw2:node_264 ;
+    hw2:obstacleClearance 4.662939e-02 .
+
+hw2:edge_273 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_275 ;
+    hw2:hasStartNode hw2:node_264 ;
+    hw2:obstacleClearance 5.409795e-04 .
+
+hw2:edge_274 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_276 ;
+    hw2:hasStartNode hw2:node_264 ;
+    hw2:obstacleClearance 4.065766e-02 .
+
+hw2:edge_275 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_277 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 3.601033e-03 .
+
+hw2:edge_276 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_278 ;
+    hw2:hasStartNode hw2:node_4 ;
+    hw2:obstacleClearance 3.983231e-01 .
+
+hw2:edge_277 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_279 ;
+    hw2:hasStartNode hw2:node_264 ;
+    hw2:obstacleClearance 2.845747e-01 .
+
+hw2:edge_278 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_280 ;
+    hw2:hasStartNode hw2:node_279 ;
+    hw2:obstacleClearance 3.312674e-01 .
+
+hw2:edge_279 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_281 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 2.919634e-03 .
+
+hw2:edge_28 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_30 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 8.391712e-03 .
+
+hw2:edge_280 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_282 ;
+    hw2:hasStartNode hw2:node_280 ;
+    hw2:obstacleClearance 7.828461e-02 .
+
+hw2:edge_281 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_283 ;
+    hw2:hasStartNode hw2:node_257 ;
+    hw2:obstacleClearance 7.900639e-02 .
+
+hw2:edge_282 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_284 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_283 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_285 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 5.355674e-03 .
+
+hw2:edge_284 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_286 ;
+    hw2:hasStartNode hw2:node_280 ;
+    hw2:obstacleClearance 8.040609e-02 .
+
+hw2:edge_285 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_287 ;
+    hw2:hasStartNode hw2:node_2 ;
+    hw2:obstacleClearance 6.854026e-01 .
+
+hw2:edge_286 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_288 ;
+    hw2:hasStartNode hw2:node_280 ;
+    hw2:obstacleClearance 1.271537e-01 .
+
+hw2:edge_287 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_289 ;
+    hw2:hasStartNode hw2:node_71 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_288 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_290 ;
+    hw2:hasStartNode hw2:node_280 ;
+    hw2:obstacleClearance 1.656223e-01 .
+
+hw2:edge_289 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_291 ;
+    hw2:hasStartNode hw2:node_240 ;
+    hw2:obstacleClearance 5.058462e-01 .
+
+hw2:edge_29 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_31 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_290 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_292 ;
+    hw2:hasStartNode hw2:node_280 ;
+    hw2:obstacleClearance 3.834477e-01 .
+
+hw2:edge_291 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_293 ;
+    hw2:hasStartNode hw2:node_292 ;
+    hw2:obstacleClearance 6.881623e-01 .
+
+hw2:edge_292 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_294 ;
+    hw2:hasStartNode hw2:node_293 ;
+    hw2:obstacleClearance 3.766417e-01 .
+
+hw2:edge_293 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_295 ;
+    hw2:hasStartNode hw2:node_294 ;
+    hw2:obstacleClearance 2.32562e-01 .
+
+hw2:edge_294 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_296 ;
+    hw2:hasStartNode hw2:node_265 ;
+    hw2:obstacleClearance 7.708185e-01 .
+
+hw2:edge_295 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_297 ;
+    hw2:hasStartNode hw2:node_254 ;
+    hw2:obstacleClearance 1.420964e-02 .
+
+hw2:edge_296 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_298 ;
+    hw2:hasStartNode hw2:node_294 ;
+    hw2:obstacleClearance 2.377295e-01 .
+
+hw2:edge_297 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_299 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 4.296087e-03 .
+
+hw2:edge_298 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_300 ;
+    hw2:hasStartNode hw2:node_279 ;
+    hw2:obstacleClearance 3.367809e-01 .
+
+hw2:edge_299 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_301 ;
+    hw2:hasStartNode hw2:node_257 ;
+    hw2:obstacleClearance 4.760393e-01 .
+
+hw2:edge_3 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_5 ;
+    hw2:hasStartNode hw2:node_4 ;
+    hw2:obstacleClearance 3.863525e-02 .
+
+hw2:edge_30 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_32 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 9.811241e-03 .
+
+hw2:edge_300 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_302 ;
+    hw2:hasStartNode hw2:node_112 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_301 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_303 ;
+    hw2:hasStartNode hw2:node_249 ;
+    hw2:obstacleClearance 9.399721e-01 .
+
+hw2:edge_302 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_304 ;
+    hw2:hasStartNode hw2:node_294 ;
+    hw2:obstacleClearance 7.863514e-02 .
+
+hw2:edge_303 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_305 ;
+    hw2:hasStartNode hw2:node_257 ;
+    hw2:obstacleClearance 1.067622e-01 .
+
+hw2:edge_304 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_306 ;
+    hw2:hasStartNode hw2:node_294 ;
+    hw2:obstacleClearance 3.751827e-01 .
+
+hw2:edge_305 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_307 ;
+    hw2:hasStartNode hw2:node_306 ;
+    hw2:obstacleClearance 5.226559e-01 .
+
+hw2:edge_306 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_308 ;
+    hw2:hasStartNode hw2:node_307 ;
+    hw2:obstacleClearance 5.633769e-01 .
+
+hw2:edge_307 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_309 ;
+    hw2:hasStartNode hw2:node_308 ;
+    hw2:obstacleClearance 7.764523e-01 .
+
+hw2:edge_308 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_310 ;
+    hw2:hasStartNode hw2:node_309 ;
+    hw2:obstacleClearance 1.082319e+00 .
+
+hw2:edge_309 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_311 ;
+    hw2:hasStartNode hw2:node_254 ;
+    hw2:obstacleClearance 1.507657e-02 .
+
+hw2:edge_31 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_33 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_310 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_312 ;
+    hw2:hasStartNode hw2:node_117 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_311 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_313 ;
+    hw2:hasStartNode hw2:node_310 ;
+    hw2:obstacleClearance 7.743096e-01 .
+
+hw2:edge_312 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_314 ;
+    hw2:hasStartNode hw2:node_159 ;
+    hw2:obstacleClearance 6.526502e-01 .
+
+hw2:edge_313 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_315 ;
+    hw2:hasStartNode hw2:node_199 ;
+    hw2:obstacleClearance 2.111084e-01 .
+
+hw2:edge_314 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_316 ;
+    hw2:hasStartNode hw2:node_3 ;
+    hw2:obstacleClearance 7.666252e-01 .
+
+hw2:edge_315 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_317 ;
+    hw2:hasStartNode hw2:node_316 ;
+    hw2:obstacleClearance 7.666252e-01 .
+
+hw2:edge_316 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_318 ;
+    hw2:hasStartNode hw2:node_71 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_317 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_319 ;
+    hw2:hasStartNode hw2:node_313 ;
+    hw2:obstacleClearance 4.446913e-01 .
+
+hw2:edge_318 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_320 ;
+    hw2:hasStartNode hw2:node_313 ;
+    hw2:obstacleClearance 7.743096e-01 .
+
+hw2:edge_319 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_321 ;
+    hw2:hasStartNode hw2:node_308 ;
+    hw2:obstacleClearance 3.181377e-01 .
+
+hw2:edge_32 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_34 ;
+    hw2:hasStartNode hw2:node_0 ;
+    hw2:obstacleClearance 7.983705e-02 .
+
+hw2:edge_320 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_322 ;
+    hw2:hasStartNode hw2:node_199 ;
+    hw2:obstacleClearance 2.043545e-02 .
+
+hw2:edge_321 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_323 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 1.821833e-03 .
+
+hw2:edge_322 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_324 ;
+    hw2:hasStartNode hw2:node_321 ;
+    hw2:obstacleClearance 2.051264e-01 .
+
+hw2:edge_323 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_325 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 1.202987e-03 .
+
+hw2:edge_324 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_326 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_325 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_327 ;
+    hw2:hasStartNode hw2:node_257 ;
+    hw2:obstacleClearance 7.283385e-02 .
+
+hw2:edge_326 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_328 ;
+    hw2:hasStartNode hw2:node_319 ;
+    hw2:obstacleClearance 4.446913e-01 .
+
+hw2:edge_327 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_329 ;
+    hw2:hasStartNode hw2:node_131 ;
+    hw2:obstacleClearance 2.669429e-01 .
+
+hw2:edge_328 a hw2:Edge ;
+    hw2:entersRestrictedZone hw2:zone_living ;
+    hw2:hasEndNode hw2:node_330 ;
+    hw2:hasStartNode hw2:node_328 ;
+    hw2:obstacleClearance 7.65934e-01 .
+
+hw2:edge_329 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_331 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 3.345434e-03 .
+
+hw2:edge_33 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_35 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 5.455995e-04 .
+
+hw2:edge_330 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_332 ;
+    hw2:hasStartNode hw2:node_291 ;
+    hw2:obstacleClearance 5.329103e-01 .
+
+hw2:edge_331 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_333 ;
+    hw2:hasStartNode hw2:node_328 ;
+    hw2:obstacleClearance 7.83974e-01 .
+
+hw2:edge_332 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_334 ;
+    hw2:hasStartNode hw2:node_333 ;
+    hw2:obstacleClearance 4.704541e-01 .
+
+hw2:edge_333 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_335 ;
+    hw2:hasStartNode hw2:node_257 ;
+    hw2:obstacleClearance 9.956865e-03 .
+
+hw2:edge_334 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_336 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 3.955018e-03 .
+
+hw2:edge_335 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_337 ;
+    hw2:hasStartNode hw2:node_228 ;
+    hw2:obstacleClearance 8.666193e-02 .
+
+hw2:edge_336 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_338 ;
+    hw2:hasStartNode hw2:node_173 ;
+    hw2:obstacleClearance 7.172676e-01 .
+
+hw2:edge_337 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_339 ;
+    hw2:hasStartNode hw2:node_307 ;
+    hw2:obstacleClearance 5.633769e-01 .
+
+hw2:edge_338 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_340 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 4.531298e-03 .
+
+hw2:edge_339 a hw2:Edge ;
+    hw2:entersRestrictedZone hw2:zone_kitchen ;
+    hw2:hasEndNode hw2:node_341 ;
+    hw2:hasStartNode hw2:node_338 ;
+    hw2:obstacleClearance 4.44737e-01 .
+
+hw2:edge_34 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_36 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 3.497942e-04 .
+
+hw2:edge_340 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_342 ;
+    hw2:hasStartNode hw2:node_243 ;
+    hw2:obstacleClearance 6.100385e-01 .
+
+hw2:edge_341 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_343 ;
+    hw2:hasStartNode hw2:node_303 ;
+    hw2:obstacleClearance 9.399721e-01 .
+
+hw2:edge_342 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_344 ;
+    hw2:hasStartNode hw2:node_309 ;
+    hw2:obstacleClearance 8.344599e-01 .
+
+hw2:edge_343 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_345 ;
+    hw2:hasStartNode hw2:node_334 ;
+    hw2:obstacleClearance 4.704541e-01 .
+
+hw2:edge_344 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_346 ;
+    hw2:hasStartNode hw2:node_343 ;
+    hw2:obstacleClearance 8.548922e-01 .
+
+hw2:edge_345 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_347 ;
+    hw2:hasStartNode hw2:node_345 ;
+    hw2:obstacleClearance 8.271479e-01 .
+
+hw2:edge_346 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_348 ;
+    hw2:hasStartNode hw2:node_347 ;
+    hw2:obstacleClearance 5.677878e-01 .
+
+hw2:edge_347 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_349 ;
+    hw2:hasStartNode hw2:node_321 ;
+    hw2:obstacleClearance 9.640818e-02 .
+
+hw2:edge_348 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_350 ;
+    hw2:hasStartNode hw2:node_199 ;
+    hw2:obstacleClearance 2.317441e-01 .
+
+hw2:edge_349 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_351 ;
+    hw2:hasStartNode hw2:node_264 ;
+    hw2:obstacleClearance 5.214584e-02 .
+
+hw2:edge_35 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_37 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 2.345495e-03 .
+
+hw2:edge_350 a hw2:Edge ;
+    hw2:entersRestrictedZone hw2:zone_living ;
+    hw2:hasEndNode hw2:node_352 ;
+    hw2:hasStartNode hw2:node_320 ;
+    hw2:obstacleClearance 5.468885e-01 .
+
+hw2:edge_351 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_353 ;
+    hw2:hasStartNode hw2:node_348 ;
+    hw2:obstacleClearance 1.179934e-01 .
+
+hw2:edge_352 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_354 ;
+    hw2:hasStartNode hw2:node_345 ;
+    hw2:obstacleClearance 4.741425e-01 .
+
+hw2:edge_353 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_355 ;
+    hw2:hasStartNode hw2:node_348 ;
+    hw2:obstacleClearance 1.179934e-01 .
+
+hw2:edge_354 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_356 ;
+    hw2:hasStartNode hw2:node_348 ;
+    hw2:obstacleClearance 1.179934e-01 .
+
+hw2:edge_355 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_357 ;
+    hw2:hasStartNode hw2:node_261 ;
+    hw2:obstacleClearance 4.976121e-01 .
+
+hw2:edge_356 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_358 ;
+    hw2:hasStartNode hw2:node_280 ;
+    hw2:obstacleClearance 3.474764e-01 .
+
+hw2:edge_357 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_359 ;
+    hw2:hasStartNode hw2:node_313 ;
+    hw2:obstacleClearance 6.320435e-01 .
+
+hw2:edge_358 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_360 ;
+    hw2:hasStartNode hw2:node_309 ;
+    hw2:obstacleClearance 9.37702e-01 .
+
+hw2:edge_359 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_361 ;
+    hw2:hasStartNode hw2:node_303 ;
+    hw2:obstacleClearance 9.366064e-01 .
+
+hw2:edge_36 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_38 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 2.731195e-03 .
+
+hw2:edge_360 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_362 ;
+    hw2:hasStartNode hw2:node_348 ;
+    hw2:obstacleClearance 1.179934e-01 .
+
+hw2:edge_361 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_363 ;
+    hw2:hasStartNode hw2:node_339 ;
+    hw2:obstacleClearance 1.696959e-01 .
+
+hw2:edge_362 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_364 ;
+    hw2:hasStartNode hw2:node_348 ;
+    hw2:obstacleClearance 1.179934e-01 .
+
+hw2:edge_363 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_365 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_364 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_366 ;
+    hw2:hasStartNode hw2:node_339 ;
+    hw2:obstacleClearance 5.059488e-01 .
+
+hw2:edge_365 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_367 ;
+    hw2:hasStartNode hw2:node_308 ;
+    hw2:obstacleClearance 7.70242e-01 .
+
+hw2:edge_366 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_368 ;
+    hw2:hasStartNode hw2:node_354 ;
+    hw2:obstacleClearance 1.422475e-01 .
+
+hw2:edge_367 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_369 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_368 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_370 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_369 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_371 ;
+    hw2:hasStartNode hw2:node_348 ;
+    hw2:obstacleClearance 5.677878e-01 .
+
+hw2:edge_37 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_39 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 7.429112e-03 .
+
+hw2:edge_370 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_372 ;
+    hw2:hasStartNode hw2:node_348 ;
+    hw2:obstacleClearance 1.179934e-01 .
+
+hw2:edge_371 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_373 ;
+    hw2:hasStartNode hw2:node_348 ;
+    hw2:obstacleClearance 1.179934e-01 .
+
+hw2:edge_372 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_374 ;
+    hw2:hasStartNode hw2:node_371 ;
+    hw2:obstacleClearance 5.96954e-01 .
+
+hw2:edge_373 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_375 ;
+    hw2:hasStartNode hw2:node_294 ;
+    hw2:obstacleClearance 3.766417e-01 .
+
+hw2:edge_374 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_376 ;
+    hw2:hasStartNode hw2:node_307 ;
+    hw2:obstacleClearance 5.633769e-01 .
+
+hw2:edge_375 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_377 ;
+    hw2:hasStartNode hw2:node_71 ;
+    hw2:obstacleClearance 3.189673e-01 .
+
+hw2:edge_376 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_378 ;
+    hw2:hasStartNode hw2:node_58 ;
+    hw2:obstacleClearance 1.395361e-02 .
+
+hw2:edge_377 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_379 ;
+    hw2:hasStartNode hw2:node_230 ;
+    hw2:obstacleClearance 7.909799e-01 .
+
+hw2:edge_378 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_380 ;
+    hw2:hasStartNode hw2:node_342 ;
+    hw2:obstacleClearance 7.252298e-01 .
+
+hw2:edge_379 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_381 ;
+    hw2:hasStartNode hw2:node_344 ;
+    hw2:obstacleClearance 4.389143e-01 .
+
+hw2:edge_38 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_40 ;
+    hw2:hasStartNode hw2:node_2 ;
+    hw2:obstacleClearance 7.730428e-01 .
+
+hw2:edge_380 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_382 ;
+    hw2:hasStartNode hw2:node_58 ;
+    hw2:obstacleClearance 1.958613e-03 .
+
+hw2:edge_381 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_383 ;
+    hw2:hasStartNode hw2:node_354 ;
+    hw2:obstacleClearance 6.300462e-02 .
+
+hw2:edge_382 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_384 ;
+    hw2:hasStartNode hw2:node_354 ;
+    hw2:obstacleClearance 7.631398e-02 .
+
+hw2:edge_383 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_385 ;
+    hw2:hasStartNode hw2:node_354 ;
+    hw2:obstacleClearance 3.990702e-01 .
+
+hw2:edge_384 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_386 ;
+    hw2:hasStartNode hw2:node_374 ;
+    hw2:obstacleClearance 4.341636e-01 .
+
+hw2:edge_385 a hw2:Edge ;
+    hw2:entersRestrictedZone hw2:zone_living ;
+    hw2:hasEndNode hw2:node_387 ;
+    hw2:hasStartNode hw2:node_366 ;
+    hw2:obstacleClearance 2.602704e-01 .
+
+hw2:edge_386 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_388 ;
+    hw2:hasStartNode hw2:node_328 ;
+    hw2:obstacleClearance 8.458875e-01 .
+
+hw2:edge_387 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_389 ;
+    hw2:hasStartNode hw2:node_319 ;
+    hw2:obstacleClearance 4.446913e-01 .
+
+hw2:edge_388 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_390 ;
+    hw2:hasStartNode hw2:node_328 ;
+    hw2:obstacleClearance 7.79092e-01 .
+
+hw2:edge_389 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_391 ;
+    hw2:hasStartNode hw2:node_357 ;
+    hw2:obstacleClearance 5.838965e-01 .
+
+hw2:edge_39 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_41 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 2.512274e-01 .
+
+hw2:edge_390 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_392 ;
+    hw2:hasStartNode hw2:node_199 ;
+    hw2:obstacleClearance 2.327061e-01 .
+
+hw2:edge_391 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_393 ;
+    hw2:hasStartNode hw2:node_388 ;
+    hw2:obstacleClearance 7.824784e-01 .
+
+hw2:edge_392 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_394 ;
+    hw2:hasStartNode hw2:node_386 ;
+    hw2:obstacleClearance 4.341636e-01 .
+
+hw2:edge_393 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_395 ;
+    hw2:hasStartNode hw2:node_310 ;
+    hw2:obstacleClearance 9.092737e-01 .
+
+hw2:edge_394 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_396 ;
+    hw2:hasStartNode hw2:node_386 ;
+    hw2:obstacleClearance 3.208288e-01 .
+
+hw2:edge_395 a hw2:Edge ;
+    hw2:entersRestrictedZone hw2:zone_living ;
+    hw2:hasEndNode hw2:node_397 ;
+    hw2:hasStartNode hw2:node_393 ;
+    hw2:obstacleClearance 4.538977e-01 .
+
+hw2:edge_396 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_398 ;
+    hw2:hasStartNode hw2:node_212 ;
+    hw2:obstacleClearance 5.237908e-03 .
+
+hw2:edge_397 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_399 ;
+    hw2:hasStartNode hw2:node_347 ;
+    hw2:obstacleClearance 9.909345e-01 .
+
+hw2:edge_398 a hw2:Edge ;
+    hw2:entersRestrictedZone hw2:zone_living ;
+    hw2:hasEndNode hw2:node_400 ;
+    hw2:hasStartNode hw2:node_366 ;
+    hw2:obstacleClearance 2.386681e-01 .
+
+hw2:edge_399 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_401 ;
+    hw2:hasStartNode hw2:node_396 ;
+    hw2:obstacleClearance 2.891576e-01 .
+
+hw2:edge_4 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_6 ;
+    hw2:hasStartNode hw2:node_4 ;
+    hw2:obstacleClearance 5.112238e-02 .
+
+hw2:edge_40 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_42 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 4.320744e-03 .
+
+hw2:edge_400 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_1 ;
+    hw2:hasStartNode hw2:node_401 ;
+    hw2:obstacleClearance 3.115922e-01 .
+
+hw2:edge_41 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_43 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 6.39339e-06 .
+
+hw2:edge_42 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_44 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 3.680427e-03 .
+
+hw2:edge_43 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_45 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 4.437256e-03 .
+
+hw2:edge_44 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_46 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 5.681601e-03 .
+
+hw2:edge_45 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_47 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_46 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_48 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 4.256442e-03 .
+
+hw2:edge_47 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_49 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 8.904028e-04 .
+
+hw2:edge_48 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_50 ;
+    hw2:hasStartNode hw2:node_11 ;
+    hw2:obstacleClearance 2.323259e-01 .
+
+hw2:edge_49 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_51 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.444615e-03 .
+
+hw2:edge_5 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_7 ;
+    hw2:hasStartNode hw2:node_4 ;
+    hw2:obstacleClearance 3.236256e-02 .
+
+hw2:edge_50 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_52 ;
+    hw2:hasStartNode hw2:node_23 ;
+    hw2:obstacleClearance 1.264163e-01 .
+
+hw2:edge_51 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_53 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 6.193606e-03 .
+
+hw2:edge_52 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_54 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.163506e-01 .
+
+hw2:edge_53 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_55 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_54 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_56 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 8.686614e-04 .
+
+hw2:edge_55 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_57 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 3.118265e-03 .
+
+hw2:edge_56 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_58 ;
+    hw2:hasStartNode hw2:node_2 ;
+    hw2:obstacleClearance 4.225122e-01 .
+
+hw2:edge_57 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_59 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 7.020489e-03 .
+
+hw2:edge_58 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_60 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 2.575343e-04 .
+
+hw2:edge_59 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_61 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.328255e-03 .
+
+hw2:edge_6 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_8 ;
+    hw2:hasStartNode hw2:node_4 ;
+    hw2:obstacleClearance 2.35299e-02 .
+
+hw2:edge_60 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_62 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 5.565932e-02 .
+
+hw2:edge_61 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_63 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_62 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_64 ;
+    hw2:hasStartNode hw2:node_4 ;
+    hw2:obstacleClearance 5.106256e-01 .
+
+hw2:edge_63 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_65 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_64 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_66 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_65 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_67 ;
+    hw2:hasStartNode hw2:node_0 ;
+    hw2:obstacleClearance 5.0628e-01 .
+
+hw2:edge_66 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_68 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_67 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_69 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 9.516596e-02 .
+
+hw2:edge_68 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_70 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.349405e-01 .
+
+hw2:edge_69 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_71 ;
+    hw2:hasStartNode hw2:node_58 ;
+    hw2:obstacleClearance 3.189673e-01 .
+
+hw2:edge_7 a hw2:Edge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_9 ;
+    hw2:hasStartNode hw2:node_4 ;
+    hw2:obstacleClearance 2.512274e-01 .
+
+hw2:edge_70 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_72 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_71 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_73 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_72 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_74 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 3.078163e-05 .
+
+hw2:edge_73 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_75 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_74 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_76 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 2.11077e-03 .
+
+hw2:edge_75 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_77 ;
+    hw2:hasStartNode hw2:node_23 ;
+    hw2:obstacleClearance 1.721666e-02 .
+
+hw2:edge_76 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_78 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.237532e-03 .
+
+hw2:edge_77 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_79 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 9.080579e-02 .
+
+hw2:edge_78 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_80 ;
+    hw2:hasStartNode hw2:node_23 ;
+    hw2:obstacleClearance 8.6081e-02 .
+
+hw2:edge_79 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_81 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_8 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_10 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_80 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_82 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 2.216099e-01 .
+
+hw2:edge_81 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_83 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.970373e-01 .
+
+hw2:edge_82 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_84 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 3.300903e-03 .
+
+hw2:edge_83 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_85 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_84 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_86 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 3.02963e-04 .
+
+hw2:edge_85 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_87 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 9.098141e-02 .
+
+hw2:edge_86 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_88 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.498048e-01 .
+
+hw2:edge_87 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_89 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_88 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_90 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 4.694097e-03 .
+
+hw2:edge_89 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_91 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 6.054154e-02 .
+
+hw2:edge_9 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_11 ;
+    hw2:hasStartNode hw2:node_3 ;
+    hw2:obstacleClearance 5.311399e-01 .
+
+hw2:edge_90 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_92 ;
+    hw2:hasStartNode hw2:node_11 ;
+    hw2:obstacleClearance 4.270565e-01 .
+
+hw2:edge_91 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_93 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_92 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_94 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 1.104036e-03 .
+
+hw2:edge_93 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_95 ;
+    hw2:hasStartNode hw2:node_92 ;
+    hw2:obstacleClearance 3.422694e-01 .
+
+hw2:edge_94 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_96 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_95 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_97 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 1.724352e-03 .
+
+hw2:edge_96 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_98 ;
+    hw2:hasStartNode hw2:node_41 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_97 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_99 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 0e+00 .
+
+hw2:edge_98 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_100 ;
+    hw2:hasStartNode hw2:node_95 ;
+    hw2:obstacleClearance 2.849643e-02 .
+
+hw2:edge_99 a hw2:Edge ;
+    hw2:hasEndNode hw2:node_101 ;
+    hw2:hasStartNode hw2:node_9 ;
+    hw2:obstacleClearance 3.404407e-03 .
+
+hw2:person_1 a hw2:PersonalSpace .
+
+hw2:run_tc_02 a hw2:PlanningRun ;
+    hw2:goalObject "stair"^^xsd:string ;
+    hw2:hasGoalNode hw2:node_1 ;
+    hw2:hasRootNode hw2:node_0 .
+
+hw2:zone_dining a hw2:RestrictedZone ;
+    hw2:containsGoal false .
+
+hw2:node_10 a hw2:Node ;
+    hw2:worldX 2.212335e+00 ;
+    hw2:worldZ -7.548124e-01 .
+
+hw2:node_100 a hw2:Node ;
+    hw2:worldX 1.798287e+00 ;
+    hw2:worldZ -5.413204e-01 .
+
+hw2:node_101 a hw2:Node ;
+    hw2:worldX 2.55558e+00 ;
+    hw2:worldZ -7.116214e-01 .
+
+hw2:node_102 a hw2:Node ;
+    hw2:worldX 1.443748e+00 ;
+    hw2:worldZ -6.333887e-01 .
+
+hw2:node_103 a hw2:Node ;
+    hw2:worldX 2.543054e+00 ;
+    hw2:worldZ -7.088828e-01 .
+
+hw2:node_104 a hw2:Node ;
+    hw2:worldX 2.968274e+00 ;
+    hw2:worldZ -9.093322e-01 .
+
+hw2:node_105 a hw2:Node ;
+    hw2:worldX 1.82772e+00 ;
+    hw2:worldZ -5.457907e-01 .
+
+hw2:node_106 a hw2:Node ;
+    hw2:worldX 2.723636e+00 ;
+    hw2:worldZ -7.561836e-01 .
+
+hw2:node_107 a hw2:Node ;
+    hw2:worldX 1.703489e+00 ;
+    hw2:worldZ -5.388568e-01 .
+
+hw2:node_108 a hw2:Node ;
+    hw2:worldX 1.621855e+00 ;
+    hw2:worldZ -5.513337e-01 .
+
+hw2:node_109 a hw2:Node ;
+    hw2:worldX 2.899912e+00 ;
+    hw2:worldZ -1.680661e+00 .
+
+hw2:node_110 a hw2:Node ;
+    hw2:worldX 3.28796e+00 ;
+    hw2:worldZ -3.327353e+00 .
+
+hw2:node_113 a hw2:Node ;
+    hw2:worldX 1.438156e+00 ;
+    hw2:worldZ -3.878295e-01 .
+
+hw2:node_114 a hw2:Node ;
+    hw2:worldX 1.449467e+00 ;
+    hw2:worldZ -3.919971e-01 .
+
+hw2:node_116 a hw2:Node ;
+    hw2:worldX 2.762212e+00 ;
+    hw2:worldZ -1.993076e+00 .
+
+hw2:node_12 a hw2:Node ;
+    hw2:worldX 2.530565e+00 ;
+    hw2:worldZ -7.064846e-01 .
+
+hw2:node_120 a hw2:Node ;
+    hw2:worldX 3.162543e+00 ;
+    hw2:worldZ -1.13758e+00 .
+
+hw2:node_121 a hw2:Node ;
+    hw2:worldX 1.396895e+00 ;
+    hw2:worldZ 7.440252e-01 .
+
+hw2:node_122 a hw2:Node ;
+    hw2:worldX 1.352968e+00 ;
+    hw2:worldZ 7.934203e-01 .
+
+hw2:node_123 a hw2:Node ;
+    hw2:worldX 1.219535e+00 ;
+    hw2:worldZ 8.874376e-01 .
+
+hw2:node_124 a hw2:Node ;
+    hw2:worldX 1.275763e+00 ;
+    hw2:worldZ 8.556539e-01 .
+
+hw2:node_125 a hw2:Node ;
+    hw2:worldX 8.688746e-01 ;
+    hw2:worldZ 9.190987e-01 .
+
+hw2:node_126 a hw2:Node ;
+    hw2:worldX 1.270818e+00 ;
+    hw2:worldZ 8.588466e-01 .
+
+hw2:node_127 a hw2:Node ;
+    hw2:worldX 1.168244e+00 ;
+    hw2:worldZ 9.087768e-01 .
+
+hw2:node_128 a hw2:Node ;
+    hw2:worldX 1.275763e+00 ;
+    hw2:worldZ 8.556539e-01 .
+
+hw2:node_129 a hw2:Node ;
+    hw2:worldX 1.30364e+00 ;
+    hw2:worldZ 8.360368e-01 .
+
+hw2:node_13 a hw2:Node ;
+    hw2:worldX 2.168835e+00 ;
+    hw2:worldZ -7.802317e-01 .
+
+hw2:node_130 a hw2:Node ;
+    hw2:worldX 1.33777e+00 ;
+    hw2:worldZ 8.077746e-01 .
+
+hw2:node_132 a hw2:Node ;
+    hw2:worldX 2.952476e-01 ;
+    hw2:worldZ 1.137609e+00 .
+
+hw2:node_133 a hw2:Node ;
+    hw2:worldX 2.684689e+00 ;
+    hw2:worldZ -3.256595e+00 .
+
+hw2:node_134 a hw2:Node ;
+    hw2:worldX 3.191079e-01 ;
+    hw2:worldZ 1.156164e+00 .
+
+hw2:node_135 a hw2:Node ;
+    hw2:worldX 5.350925e-01 ;
+    hw2:worldZ 1.246102e+00 .
+
+hw2:node_136 a hw2:Node ;
+    hw2:worldX 5.6764e-01 ;
+    hw2:worldZ 1.250212e+00 .
+
+hw2:node_137 a hw2:Node ;
+    hw2:worldX 6.039392e-01 ;
+    hw2:worldZ 1.252263e+00 .
+
+hw2:node_138 a hw2:Node ;
+    hw2:worldX 6.908743e-01 ;
+    hw2:worldZ 1.246414e+00 .
+
+hw2:node_139 a hw2:Node ;
+    hw2:worldX 9.117555e-01 ;
+    hw2:worldZ 1.154017e+00 .
+
+hw2:node_14 a hw2:Node ;
+    hw2:worldX 2.04552e+00 ;
+    hw2:worldZ -8.947217e-01 .
+
+hw2:node_140 a hw2:Node ;
+    hw2:worldX 4.073734e-01 ;
+    hw2:worldZ 1.207684e+00 .
+
+hw2:node_141 a hw2:Node ;
+    hw2:worldX 5.484748e-01 ;
+    hw2:worldZ 1.248055e+00 .
+
+hw2:node_142 a hw2:Node ;
+    hw2:worldX 6.89003e-01 ;
+    hw2:worldZ 1.246702e+00 .
+
+hw2:node_143 a hw2:Node ;
+    hw2:worldX 7.129739e-01 ;
+    hw2:worldZ 1.242464e+00 .
+
+hw2:node_144 a hw2:Node ;
+    hw2:worldX 6.372327e-01 ;
+    hw2:worldZ 1.251822e+00 .
+
+hw2:node_145 a hw2:Node ;
+    hw2:worldX 9.117555e-01 ;
+    hw2:worldZ 1.154017e+00 .
+
+hw2:node_146 a hw2:Node ;
+    hw2:worldX 9.117555e-01 ;
+    hw2:worldZ 1.154017e+00 .
+
+hw2:node_147 a hw2:Node ;
+    hw2:worldX 2.292818e+00 ;
+    hw2:worldZ -2.687204e+00 .
+
+hw2:node_148 a hw2:Node ;
+    hw2:worldX 1.901038e+00 ;
+    hw2:worldZ -1.332443e+00 .
+
+hw2:node_149 a hw2:Node ;
+    hw2:worldX 1.337705e+00 ;
+    hw2:worldZ 8.078338e-01 .
+
+hw2:node_15 a hw2:Node ;
+    hw2:worldX 2.424565e+00 ;
+    hw2:worldZ -6.989954e-01 .
+
+hw2:node_151 a hw2:Node ;
+    hw2:worldX 1.298666e+00 ;
+    hw2:worldZ 8.397492e-01 .
+
+hw2:node_152 a hw2:Node ;
+    hw2:worldX 8.433314e-01 ;
+    hw2:worldZ 1.196655e+00 .
+
+hw2:node_153 a hw2:Node ;
+    hw2:worldX 3.715075e-01 ;
+    hw2:worldZ 1.18964e+00 .
+
+hw2:node_154 a hw2:Node ;
+    hw2:worldX 7.369976e-01 ;
+    hw2:worldZ 1.236992e+00 .
+
+hw2:node_155 a hw2:Node ;
+    hw2:worldX 8.054023e-01 ;
+    hw2:worldZ 1.214267e+00 .
+
+hw2:node_156 a hw2:Node ;
+    hw2:worldX 5.706846e-01 ;
+    hw2:worldZ 1.250486e+00 .
+
+hw2:node_157 a hw2:Node ;
+    hw2:worldX 3.661508e+00 ;
+    hw2:worldZ -3.074684e+00 .
+
+hw2:node_158 a hw2:Node ;
+    hw2:worldX 1.319752e+00 ;
+    hw2:worldZ 8.233292e-01 .
+
+hw2:node_16 a hw2:Node ;
+    hw2:worldX 1.967408e+00 ;
+    hw2:worldZ -1.042908e+00 .
+
+hw2:node_160 a hw2:Node ;
+    hw2:worldX 9.117555e-01 ;
+    hw2:worldZ 1.154017e+00 .
+
+hw2:node_161 a hw2:Node ;
+    hw2:worldX 7.160786e-01 ;
+    hw2:worldZ 1.241827e+00 .
+
+hw2:node_162 a hw2:Node ;
+    hw2:worldX 8.419498e-01 ;
+    hw2:worldZ 1.197365e+00 .
+
+hw2:node_163 a hw2:Node ;
+    hw2:worldX 1.489103e+00 ;
+    hw2:worldZ -6.06266e-01 .
+
+hw2:node_164 a hw2:Node ;
+    hw2:worldX 2.596447e+00 ;
+    hw2:worldZ -1.390373e+00 .
+
+hw2:node_165 a hw2:Node ;
+    hw2:worldX 6.609955e-01 ;
+    hw2:worldZ 1.250148e+00 .
+
+hw2:node_166 a hw2:Node ;
+    hw2:worldX 2.233735e+00 ;
+    hw2:worldZ -1.865032e+00 .
+
+hw2:node_167 a hw2:Node ;
+    hw2:worldX 8.246004e-01 ;
+    hw2:worldZ 1.205835e+00 .
+
+hw2:node_168 a hw2:Node ;
+    hw2:worldX 1.402245e+00 ;
+    hw2:worldZ 7.370153e-01 .
+
+hw2:node_17 a hw2:Node ;
+    hw2:worldX 2.614717e+00 ;
+    hw2:worldZ -7.292579e-01 .
+
+hw2:node_170 a hw2:Node ;
+    hw2:worldX 2.824519e+00 ;
+    hw2:worldZ -7.959155e-01 .
+
+hw2:node_171 a hw2:Node ;
+    hw2:worldX 9.501553e-01 ;
+    hw2:worldZ 1.122473e+00 .
+
+hw2:node_172 a hw2:Node ;
+    hw2:worldX 7.074831e-01 ;
+    hw2:worldZ 1.243542e+00 .
+
+hw2:node_174 a hw2:Node ;
+    hw2:worldX -2.535807e-02 ;
+    hw2:worldZ 1.313427e+00 .
+
+hw2:node_175 a hw2:Node ;
+    hw2:worldX -1.59688e-02 ;
+    hw2:worldZ 1.311995e+00 .
+
+hw2:node_176 a hw2:Node ;
+    hw2:worldX 1.425566e+00 ;
+    hw2:worldZ 7.030658e-01 .
+
+hw2:node_177 a hw2:Node ;
+    hw2:worldX -5.716757e-02 ;
+    hw2:worldZ 1.316934e+00 .
+
+hw2:node_178 a hw2:Node ;
+    hw2:worldX 6.870395e-01 ;
+    hw2:worldZ 1.246996e+00 .
+
+hw2:node_179 a hw2:Node ;
+    hw2:worldX 2.891364e+00 ;
+    hw2:worldZ -8.380994e-01 .
+
+hw2:node_18 a hw2:Node ;
+    hw2:worldX 2.689943e+00 ;
+    hw2:worldZ -7.641788e-01 .
+
+hw2:node_180 a hw2:Node ;
+    hw2:worldX 9.117555e-01 ;
+    hw2:worldZ 1.154017e+00 .
+
+hw2:node_181 a hw2:Node ;
+    hw2:worldX -2.583221e-01 ;
+    hw2:worldZ 1.291377e+00 .
+
+hw2:node_182 a hw2:Node ;
+    hw2:worldX 7.595699e-01 ;
+    hw2:worldZ 1.230696e+00 .
+
+hw2:node_183 a hw2:Node ;
+    hw2:worldX 7.980087e-01 ;
+    hw2:worldZ 1.217262e+00 .
+
+hw2:node_184 a hw2:Node ;
+    hw2:worldX 1.399967e+00 ;
+    hw2:worldZ 7.400324e-01 .
+
+hw2:node_185 a hw2:Node ;
+    hw2:worldX 9.117555e-01 ;
+    hw2:worldZ 1.154017e+00 .
+
+hw2:node_186 a hw2:Node ;
+    hw2:worldX -4.369761e-01 ;
+    hw2:worldZ 1.184178e+00 .
+
+hw2:node_187 a hw2:Node ;
+    hw2:worldX 9.117555e-01 ;
+    hw2:worldZ 1.154017e+00 .
+
+hw2:node_188 a hw2:Node ;
+    hw2:worldX 5.706558e-01 ;
+    hw2:worldZ -1.070942e+00 .
+
+hw2:node_189 a hw2:Node ;
+    hw2:worldX 7.861448e-01 ;
+    hw2:worldZ 1.221785e+00 .
+
+hw2:node_19 a hw2:Node ;
+    hw2:worldX 2.399485e+00 ;
+    hw2:worldZ -7.005287e-01 .
+
+hw2:node_190 a hw2:Node ;
+    hw2:worldX 9.117555e-01 ;
+    hw2:worldZ 1.154017e+00 .
+
+hw2:node_191 a hw2:Node ;
+    hw2:worldX 3.664931e+00 ;
+    hw2:worldZ -3.068434e+00 .
+
+hw2:node_192 a hw2:Node ;
+    hw2:worldX -4.184949e-01 ;
+    hw2:worldZ 1.200573e+00 .
+
+hw2:node_193 a hw2:Node ;
+    hw2:worldX 7.821034e-01 ;
+    hw2:worldZ 1.223248e+00 .
+
+hw2:node_194 a hw2:Node ;
+    hw2:worldX 1.310599e+00 ;
+    hw2:worldZ 8.306797e-01 .
+
+hw2:node_195 a hw2:Node ;
+    hw2:worldX 8.117226e-01 ;
+    hw2:worldZ 1.211597e+00 .
+
+hw2:node_196 a hw2:Node ;
+    hw2:worldX -8.28267e-02 ;
+    hw2:worldZ 1.318273e+00 .
+
+hw2:node_197 a hw2:Node ;
+    hw2:worldX -2.056929e-01 ;
+    hw2:worldZ 1.306274e+00 .
+
+hw2:node_198 a hw2:Node ;
+    hw2:worldX 9.117555e-01 ;
+    hw2:worldZ 1.154017e+00 .
+
+hw2:node_20 a hw2:Node ;
+    hw2:worldX 2.06158e+00 ;
+    hw2:worldZ -8.748215e-01 .
+
+hw2:node_200 a hw2:Node ;
+    hw2:worldX -4.113594e-01 ;
+    hw2:worldZ 1.206481e+00 .
+
+hw2:node_201 a hw2:Node ;
+    hw2:worldX -2.262243e-02 ;
+    hw2:worldZ 1.313028e+00 .
+
+hw2:node_202 a hw2:Node ;
+    hw2:worldX 1.869489e+00 ;
+    hw2:worldZ -5.55278e-01 .
+
+hw2:node_204 a hw2:Node ;
+    hw2:worldX 1.314596e+00 ;
+    hw2:worldZ 8.275131e-01 .
+
+hw2:node_205 a hw2:Node ;
+    hw2:worldX -1.490653e-01 ;
+    hw2:worldZ 1.315627e+00 .
+
+hw2:node_206 a hw2:Node ;
+    hw2:worldX 9.117555e-01 ;
+    hw2:worldZ 1.154017e+00 .
+
+hw2:node_207 a hw2:Node ;
+    hw2:worldX 1.39095e+00 ;
+    hw2:worldZ 7.515249e-01 .
+
+hw2:node_208 a hw2:Node ;
+    hw2:worldX 3.383436e+00 ;
+    hw2:worldZ -7.588066e-01 .
+
+hw2:node_209 a hw2:Node ;
+    hw2:worldX 1.396151e+00 ;
+    hw2:worldZ 7.449807e-01 .
+
+hw2:node_21 a hw2:Node ;
+    hw2:worldX 2.058743e+00 ;
+    hw2:worldZ -8.781882e-01 .
+
+hw2:node_210 a hw2:Node ;
+    hw2:worldX -3.026512e-01 ;
+    hw2:worldZ 1.27376e+00 .
+
+hw2:node_211 a hw2:Node ;
+    hw2:worldX 9.117555e-01 ;
+    hw2:worldZ 1.154017e+00 .
+
+hw2:node_213 a hw2:Node ;
+    hw2:worldX 1.447977e+00 ;
+    hw2:worldZ 1.175562e+00 .
+
+hw2:node_214 a hw2:Node ;
+    hw2:worldX 1.980471e+00 ;
+    hw2:worldZ -6.004177e-01 .
+
+hw2:node_215 a hw2:Node ;
+    hw2:worldX -1.8047e-01 ;
+    hw2:worldZ 1.311266e+00 .
+
+hw2:node_216 a hw2:Node ;
+    hw2:worldX 6.582113e-01 ;
+    hw2:worldZ 1.250403e+00 .
+
+hw2:node_217 a hw2:Node ;
+    hw2:worldX 1.657212e+00 ;
+    hw2:worldZ 1.126732e+00 .
+
+hw2:node_218 a hw2:Node ;
+    hw2:worldX 1.157967e+00 ;
+    hw2:worldZ -5.24362e-02 .
+
+hw2:node_219 a hw2:Node ;
+    hw2:worldX 3.588248e+00 ;
+    hw2:worldZ -8.713617e-01 .
+
+hw2:node_22 a hw2:Node ;
+    hw2:worldX 2.621009e+00 ;
+    hw2:worldZ -7.31614e-01 .
+
+hw2:node_220 a hw2:Node ;
+    hw2:worldX 1.485889e+00 ;
+    hw2:worldZ 1.173638e+00 .
+
+hw2:node_221 a hw2:Node ;
+    hw2:worldX 1.751187e+00 ;
+    hw2:worldZ 1.068242e+00 .
+
+hw2:node_222 a hw2:Node ;
+    hw2:worldX 1.702809e+00 ;
+    hw2:worldZ 1.101957e+00 .
+
+hw2:node_223 a hw2:Node ;
+    hw2:worldX 1.772188e+00 ;
+    hw2:worldZ 1.050731e+00 .
+
+hw2:node_224 a hw2:Node ;
+    hw2:worldX 1.468919e+00 ;
+    hw2:worldZ 1.174856e+00 .
+
+hw2:node_225 a hw2:Node ;
+    hw2:worldX 3.670415e+00 ;
+    hw2:worldZ -9.678671e-01 .
+
+hw2:node_226 a hw2:Node ;
+    hw2:worldX 1.702809e+00 ;
+    hw2:worldZ 1.101957e+00 .
+
+hw2:node_227 a hw2:Node ;
+    hw2:worldX -9.483445e-02 ;
+    hw2:worldZ 1.318446e+00 .
+
+hw2:node_229 a hw2:Node ;
+    hw2:worldX 2.952602e-01 ;
+    hw2:worldZ -1.782325e-01 .
+
+hw2:node_231 a hw2:Node ;
+    hw2:worldX 1.532609e+00 ;
+    hw2:worldZ 1.167253e+00 .
+
+hw2:node_232 a hw2:Node ;
+    hw2:worldX 1.650063e+00 ;
+    hw2:worldZ -3.149383e+00 .
+
+hw2:node_233 a hw2:Node ;
+    hw2:worldX -9.518339e-02 ;
+    hw2:worldZ 1.318446e+00 .
+
+hw2:node_234 a hw2:Node ;
+    hw2:worldX 6.768442e-01 ;
+    hw2:worldZ 1.248395e+00 .
+
+hw2:node_235 a hw2:Node ;
+    hw2:worldX 1.483608e+00 ;
+    hw2:worldZ 1.173836e+00 .
+
+hw2:node_236 a hw2:Node ;
+    hw2:worldX -1.391889e-01 ;
+    hw2:worldZ 1.316581e+00 .
+
+hw2:node_237 a hw2:Node ;
+    hw2:worldX 1.532424e+00 ;
+    hw2:worldZ 6.699998e-01 .
+
+hw2:node_238 a hw2:Node ;
+    hw2:worldX 6.976563e-01 ;
+    hw2:worldZ 1.245311e+00 .
+
+hw2:node_239 a hw2:Node ;
+    hw2:worldX -7.230334e-01 ;
+    hw2:worldZ 1.276664e+00 .
+
+hw2:node_24 a hw2:Node ;
+    hw2:worldX 2.614717e+00 ;
+    hw2:worldZ -7.292579e-01 .
+
+hw2:node_241 a hw2:Node ;
+    hw2:worldX 1.640434e+00 ;
+    hw2:worldZ 1.134374e+00 .
+
+hw2:node_242 a hw2:Node ;
+    hw2:worldX -1.709629e-02 ;
+    hw2:worldZ 1.312176e+00 .
+
+hw2:node_244 a hw2:Node ;
+    hw2:worldX 1.596948e+00 ;
+    hw2:worldZ 1.150862e+00 .
+
+hw2:node_245 a hw2:Node ;
+    hw2:worldX 1.702809e+00 ;
+    hw2:worldZ 1.101957e+00 .
+
+hw2:node_246 a hw2:Node ;
+    hw2:worldX 1.693853e+00 ;
+    hw2:worldZ 1.107316e+00 .
+
+hw2:node_247 a hw2:Node ;
+    hw2:worldX 3.598873e+00 ;
+    hw2:worldZ -8.813194e-01 .
+
+hw2:node_248 a hw2:Node ;
+    hw2:worldX 1.000582e+00 ;
+    hw2:worldZ -1.820627e+00 .
+
+hw2:node_25 a hw2:Node ;
+    hw2:worldX 2.541831e+00 ;
+    hw2:worldZ -7.086334e-01 .
+
+hw2:node_250 a hw2:Node ;
+    hw2:worldX 1.574489e+00 ;
+    hw2:worldZ 1.157624e+00 .
+
+hw2:node_251 a hw2:Node ;
+    hw2:worldX 3.44429e+00 ;
+    hw2:worldZ -7.797193e-01 .
+
+hw2:node_253 a hw2:Node ;
+    hw2:worldX 1.713189e+00 ;
+    hw2:worldZ 1.095421e+00 .
+
+hw2:node_255 a hw2:Node ;
+    hw2:worldX 1.469689e+00 ;
+    hw2:worldZ -1.240985e+00 .
+
+hw2:node_256 a hw2:Node ;
+    hw2:worldX 2.078901e+00 ;
+    hw2:worldZ -6.719387e-01 .
+
+hw2:node_258 a hw2:Node ;
+    hw2:worldX 1.730127e+00 ;
+    hw2:worldZ 1.083966e+00 .
+
+hw2:node_259 a hw2:Node ;
+    hw2:worldX -8.901118e-01 ;
+    hw2:worldZ 3.170835e+00 .
+
+hw2:node_26 a hw2:Node ;
+    hw2:worldX 2.651215e+00 ;
+    hw2:worldZ -7.443061e-01 .
+
+hw2:node_260 a hw2:Node ;
+    hw2:worldX -9.571099e-01 ;
+    hw2:worldZ 3.242558e+00 .
+
+hw2:node_263 a hw2:Node ;
+    hw2:worldX 1.702809e+00 ;
+    hw2:worldZ 1.101957e+00 .
+
+hw2:node_266 a hw2:Node ;
+    hw2:worldX 1.920767e+00 ;
+    hw2:worldZ 8.184809e-01 .
+
+hw2:node_267 a hw2:Node ;
+    hw2:worldX -1.611587e+00 ;
+    hw2:worldZ 3.915628e+00 .
+
+hw2:node_268 a hw2:Node ;
+    hw2:worldX 1.85303e+00 ;
+    hw2:worldZ 9.597473e-01 .
+
+hw2:node_269 a hw2:Node ;
+    hw2:worldX -1.956536e+00 ;
+    hw2:worldZ 2.330015e+00 .
+
+hw2:node_27 a hw2:Node ;
+    hw2:worldX 2.86896e+00 ;
+    hw2:worldZ -2.362294e+00 .
+
+hw2:node_270 a hw2:Node ;
+    hw2:worldX 3.407635e+00 ;
+    hw2:worldZ -7.660777e-01 .
+
+hw2:node_271 a hw2:Node ;
+    hw2:worldX 6.461175e-01 ;
+    hw2:worldZ 1.251329e+00 .
+
+hw2:node_272 a hw2:Node ;
+    hw2:worldX 1.719709e+00 ;
+    hw2:worldZ 1.091131e+00 .
+
+hw2:node_273 a hw2:Node ;
+    hw2:worldX 1.702809e+00 ;
+    hw2:worldZ 1.101957e+00 .
+
+hw2:node_274 a hw2:Node ;
+    hw2:worldX -1.121355e+00 ;
+    hw2:worldZ 3.700312e+00 .
+
+hw2:node_275 a hw2:Node ;
+    hw2:worldX -1.29495e+00 ;
+    hw2:worldZ 3.85923e+00 .
+
+hw2:node_276 a hw2:Node ;
+    hw2:worldX -1.403775e+00 ;
+    hw2:worldZ 3.903451e+00 .
+
+hw2:node_277 a hw2:Node ;
+    hw2:worldX 1.865554e+00 ;
+    hw2:worldZ 9.406988e-01 .
+
+hw2:node_278 a hw2:Node ;
+    hw2:worldX 3.036797e+00 ;
+    hw2:worldZ -1.461386e+00 .
+
+hw2:node_28 a hw2:Node ;
+    hw2:worldX 2.316744e+00 ;
+    hw2:worldZ -7.147524e-01 .
+
+hw2:node_281 a hw2:Node ;
+    hw2:worldX 1.584171e+00 ;
+    hw2:worldZ 1.154849e+00 .
+
+hw2:node_282 a hw2:Node ;
+    hw2:worldX -1.134318e+00 ;
+    hw2:worldZ 4.441089e+00 .
+
+hw2:node_283 a hw2:Node ;
+    hw2:worldX -4.782133e-01 ;
+    hw2:worldZ 1.992936e+00 .
+
+hw2:node_284 a hw2:Node ;
+    hw2:worldX 1.695362e+00 ;
+    hw2:worldZ 1.10643e+00 .
+
+hw2:node_285 a hw2:Node ;
+    hw2:worldX 1.880351e+00 ;
+    hw2:worldZ 9.154175e-01 .
+
+hw2:node_286 a hw2:Node ;
+    hw2:worldX -1.132267e+00 ;
+    hw2:worldZ 4.420274e+00 .
+
+hw2:node_287 a hw2:Node ;
+    hw2:worldX 2.408813e+00 ;
+    hw2:worldZ -2.421146e+00 .
+
+hw2:node_288 a hw2:Node ;
+    hw2:worldX -1.153594e+00 ;
+    hw2:worldZ 4.530993e+00 .
+
+hw2:node_289 a hw2:Node ;
+    hw2:worldX 3.71231e+00 ;
+    hw2:worldZ -2.942003e+00 .
+
+hw2:node_29 a hw2:Node ;
+    hw2:worldX 2.186674e+00 ;
+    hw2:worldZ -7.690918e-01 .
+
+hw2:node_290 a hw2:Node ;
+    hw2:worldX -1.168244e+00 ;
+    hw2:worldZ 4.571574e+00 .
+
+hw2:node_295 a hw2:Node ;
+    hw2:worldX -4.408892e-01 ;
+    hw2:worldZ 5.638294e+00 .
+
+hw2:node_296 a hw2:Node ;
+    hw2:worldX -1.537611e+00 ;
+    hw2:worldZ 2.527683e+00 .
+
+hw2:node_297 a hw2:Node ;
+    hw2:worldX -8.318056e-01 ;
+    hw2:worldZ 3.073401e+00 .
+
+hw2:node_298 a hw2:Node ;
+    hw2:worldX -4.386744e-01 ;
+    hw2:worldZ 5.631024e+00 .
+
+hw2:node_299 a hw2:Node ;
+    hw2:worldX 1.888724e+00 ;
+    hw2:worldZ 8.994184e-01 .
+
+hw2:node_30 a hw2:Node ;
+    hw2:worldX 2.284926e+00 ;
+    hw2:worldZ -7.241602e-01 .
+
+hw2:node_300 a hw2:Node ;
+    hw2:worldX -1.828737e+00 ;
+    hw2:worldZ 3.675593e+00 .
+
+hw2:node_301 a hw2:Node ;
+    hw2:worldX -1.027791e+00 ;
+    hw2:worldZ 1.690561e+00 .
+
+hw2:node_302 a hw2:Node ;
+    hw2:worldX 1.46624e+00 ;
+    hw2:worldZ -4.287087e-01 .
+
+hw2:node_304 a hw2:Node ;
+    hw2:worldX -5.27784e-01 ;
+    hw2:worldZ 5.80148e+00 .
+
+hw2:node_305 a hw2:Node ;
+    hw2:worldX -6.266269e-01 ;
+    hw2:worldZ 1.477562e+00 .
+
+hw2:node_31 a hw2:Node ;
+    hw2:worldX 2.589287e+00 ;
+    hw2:worldZ -7.206963e-01 .
+
+hw2:node_311 a hw2:Node ;
+    hw2:worldX -7.89128e-01 ;
+    hw2:worldZ 2.91056e+00 .
+
+hw2:node_312 a hw2:Node ;
+    hw2:worldX 9.157109e-01 ;
+    hw2:worldZ -1.79288e+00 .
+
+hw2:node_314 a hw2:Node ;
+    hw2:worldX 2.397757e+00 ;
+    hw2:worldZ -2.152865e+00 .
+
+hw2:node_315 a hw2:Node ;
+    hw2:worldX 3.591425e+00 ;
+    hw2:worldZ -8.742784e-01 .
+
+hw2:node_317 a hw2:Node ;
+    hw2:worldX 2.595187e+00 ;
+    hw2:worldZ -1.989561e+00 .
+
+hw2:node_318 a hw2:Node ;
+    hw2:worldX 3.465712e+00 ;
+    hw2:worldZ -3.269451e+00 .
+
+hw2:node_32 a hw2:Node ;
+    hw2:worldX 2.358143e+00 ;
+    hw2:worldZ -7.058447e-01 .
+
+hw2:node_322 a hw2:Node ;
+    hw2:worldX 3.714791e+00 ;
+    hw2:worldZ -1.0526e+00 .
+
+hw2:node_323 a hw2:Node ;
+    hw2:worldX 1.420513e+00 ;
+    hw2:worldZ 1.175157e+00 .
+
+hw2:node_324 a hw2:Node ;
+    hw2:worldX 2.835287e-01 ;
+    hw2:worldZ 4.639995e+00 .
+
+hw2:node_325 a hw2:Node ;
+    hw2:worldX 1.991362e+00 ;
+    hw2:worldZ -6.066385e-01 .
+
+hw2:node_326 a hw2:Node ;
+    hw2:worldX 1.725795e+00 ;
+    hw2:worldZ 1.086993e+00 .
+
+hw2:node_327 a hw2:Node ;
+    hw2:worldX -4.735489e-01 ;
+    hw2:worldZ 1.982678e+00 .
+
+hw2:node_329 a hw2:Node ;
+    hw2:worldX 7.01722e-01 ;
+    hw2:worldZ 6.146181e-01 .
+
+hw2:node_33 a hw2:Node ;
+    hw2:worldX 2.534772e+00 ;
+    hw2:worldZ -7.072556e-01 .
+
+hw2:node_330 a hw2:Node ;
+    hw2:worldX 1.416226e+00 ;
+    hw2:worldZ 7.432943e+00 .
+
+hw2:node_331 a hw2:Node ;
+    hw2:worldX 1.583624e+00 ;
+    hw2:worldZ 1.155012e+00 .
+
+hw2:node_332 a hw2:Node ;
+    hw2:worldX -1.879653e+00 ;
+    hw2:worldZ 1.136868e+00 .
+
+hw2:node_335 a hw2:Node ;
+    hw2:worldX -4.31777e-01 ;
+    hw2:worldZ 1.75321e+00 .
+
+hw2:node_336 a hw2:Node ;
+    hw2:worldX 1.817295e+00 ;
+    hw2:worldZ 1.005549e+00 .
+
+hw2:node_337 a hw2:Node ;
+    hw2:worldX -8.102308e-01 ;
+    hw2:worldZ 3.634958e-01 .
+
+hw2:node_34 a hw2:Node ;
+    hw2:worldX 2.529335e+00 ;
+    hw2:worldZ -3.157781e+00 .
+
+hw2:node_340 a hw2:Node ;
+    hw2:worldX 1.476569e+00 ;
+    hw2:worldZ 1.174379e+00 .
+
+hw2:node_341 a hw2:Node ;
+    hw2:worldX -3.983775e-02 ;
+    hw2:worldZ -1.063207e+00 .
+
+hw2:node_346 a hw2:Node ;
+    hw2:worldX -2.029009e+00 ;
+    hw2:worldZ 1.578503e+00 .
+
+hw2:node_349 a hw2:Node ;
+    hw2:worldX 2.664705e-01 ;
+    hw2:worldZ 4.523592e+00 .
+
+hw2:node_35 a hw2:Node ;
+    hw2:worldX 2.373442e+00 ;
+    hw2:worldZ -7.034683e-01 .
+
+hw2:node_350 a hw2:Node ;
+    hw2:worldX 3.571901e+00 ;
+    hw2:worldZ -8.571197e-01 .
+
+hw2:node_351 a hw2:Node ;
+    hw2:worldX -1.110657e+00 ;
+    hw2:worldZ 3.683701e+00 .
+
+hw2:node_352 a hw2:Node ;
+    hw2:worldX 8.949915e-01 ;
+    hw2:worldZ 6.651285e+00 .
+
+hw2:node_353 a hw2:Node ;
+    hw2:worldX 4.038538e+00 ;
+    hw2:worldZ 7.469957e+00 .
+
+hw2:node_355 a hw2:Node ;
+    hw2:worldX 4.038538e+00 ;
+    hw2:worldZ 7.469957e+00 .
+
+hw2:node_356 a hw2:Node ;
+    hw2:worldX 4.038538e+00 ;
+    hw2:worldZ 7.469957e+00 .
+
+hw2:node_358 a hw2:Node ;
+    hw2:worldX -2.130747e+00 ;
+    hw2:worldZ 4.376556e+00 .
+
+hw2:node_359 a hw2:Node ;
+    hw2:worldX 1.438865e+00 ;
+    hw2:worldZ 6.209234e+00 .
+
+hw2:node_36 a hw2:Node ;
+    hw2:worldX 2.562879e+00 ;
+    hw2:worldZ -7.133736e-01 .
+
+hw2:node_360 a hw2:Node ;
+    hw2:worldX 8.201192e-01 ;
+    hw2:worldZ 5.175213e+00 .
+
+hw2:node_361 a hw2:Node ;
+    hw2:worldX -1.456712e+00 ;
+    hw2:worldZ 1.516509e+00 .
+
+hw2:node_362 a hw2:Node ;
+    hw2:worldX 4.038538e+00 ;
+    hw2:worldZ 7.469957e+00 .
+
+hw2:node_363 a hw2:Node ;
+    hw2:worldX -7.046384e-02 ;
+    hw2:worldZ 6.261703e+00 .
+
+hw2:node_364 a hw2:Node ;
+    hw2:worldX 4.038538e+00 ;
+    hw2:worldZ 7.469957e+00 .
+
+hw2:node_365 a hw2:Node ;
+    hw2:worldX 1.84592e+00 ;
+    hw2:worldZ 9.697761e-01 .
+
+hw2:node_367 a hw2:Node ;
+    hw2:worldX 1.09229e-01 ;
+    hw2:worldZ 5.254877e+00 .
+
+hw2:node_368 a hw2:Node ;
+    hw2:worldX 3.404056e+00 ;
+    hw2:worldZ 6.053456e+00 .
+
+hw2:node_369 a hw2:Node ;
+    hw2:worldX 2.587197e+00 ;
+    hw2:worldZ -7.200595e-01 .
+
+hw2:node_37 a hw2:Node ;
+    hw2:worldX 2.145296e+00 ;
+    hw2:worldZ -7.966103e-01 .
+
+hw2:node_370 a hw2:Node ;
+    hw2:worldX 1.790129e+00 ;
+    hw2:worldZ 1.034125e+00 .
+
+hw2:node_372 a hw2:Node ;
+    hw2:worldX 4.038538e+00 ;
+    hw2:worldZ 7.469957e+00 .
+
+hw2:node_373 a hw2:Node ;
+    hw2:worldX 4.038538e+00 ;
+    hw2:worldZ 7.469957e+00 .
+
+hw2:node_375 a hw2:Node ;
+    hw2:worldX -9.083342e-01 ;
+    hw2:worldZ 5.039167e+00 .
+
+hw2:node_376 a hw2:Node ;
+    hw2:worldX 1.227653e-01 ;
+    hw2:worldZ 5.56205e+00 .
+
+hw2:node_377 a hw2:Node ;
+    hw2:worldX 3.036425e+00 ;
+    hw2:worldZ -2.785861e+00 .
+
+hw2:node_378 a hw2:Node ;
+    hw2:worldX 2.655297e+00 ;
+    hw2:worldZ -3.253039e+00 .
+
+hw2:node_379 a hw2:Node ;
+    hw2:worldX 5.240273e-01 ;
+    hw2:worldZ -4.493978e-01 .
+
+hw2:node_38 a hw2:Node ;
+    hw2:worldX 2.300934e+00 ;
+    hw2:worldZ -7.191401e-01 .
+
+hw2:node_380 a hw2:Node ;
+    hw2:worldX -1.36534e+00 ;
+    hw2:worldZ 1.400516e+00 .
+
+hw2:node_381 a hw2:Node ;
+    hw2:worldX 1.48945e+00 ;
+    hw2:worldZ 4.760641e+00 .
+
+hw2:node_382 a hw2:Node ;
+    hw2:worldX 2.620207e+00 ;
+    hw2:worldZ -3.246446e+00 .
+
+hw2:node_383 a hw2:Node ;
+    hw2:worldX 3.289041e+00 ;
+    hw2:worldZ 5.971101e+00 .
+
+hw2:node_384 a hw2:Node ;
+    hw2:worldX 3.304002e+00 ;
+    hw2:worldZ 5.979206e+00 .
+
+hw2:node_385 a hw2:Node ;
+    hw2:worldX 3.542932e+00 ;
+    hw2:worldZ 6.291371e+00 .
+
+hw2:node_387 a hw2:Node ;
+    hw2:worldX 1.063885e-01 ;
+    hw2:worldZ 6.454057e+00 .
+
+hw2:node_389 a hw2:Node ;
+    hw2:worldX 1.645652e+00 ;
+    hw2:worldZ 6.701255e+00 .
+
+hw2:node_39 a hw2:Node ;
+    hw2:worldX 2.16267e+00 ;
+    hw2:worldZ -7.843294e-01 .
+
+hw2:node_390 a hw2:Node ;
+    hw2:worldX 1.696002e+00 ;
+    hw2:worldZ 6.951842e+00 .
+
+hw2:node_391 a hw2:Node ;
+    hw2:worldX -1.897917e+00 ;
+    hw2:worldZ 3.051395e+00 .
+
+hw2:node_392 a hw2:Node ;
+    hw2:worldX 3.471515e+00 ;
+    hw2:worldZ -7.920506e-01 .
+
+hw2:node_394 a hw2:Node ;
+    hw2:worldX 4.353536e+00 ;
+    hw2:worldZ 8.03413e+00 .
+
+hw2:node_395 a hw2:Node ;
+    hw2:worldX 6.572144e-01 ;
+    hw2:worldZ 5.99869e+00 .
+
+hw2:node_397 a hw2:Node ;
+    hw2:worldX 1.689594e+00 ;
+    hw2:worldZ 8.217936e+00 .
+
+hw2:node_398 a hw2:Node ;
+    hw2:worldX 1.775031e+00 ;
+    hw2:worldZ 1.048207e+00 .
+
+hw2:node_399 a hw2:Node ;
+    hw2:worldX 2.80723e+00 ;
+    hw2:worldZ 7.51113e+00 .
+
+hw2:node_40 a hw2:Node ;
+    hw2:worldX 2.58438e+00 ;
+    hw2:worldZ -2.232133e+00 .
+
+hw2:node_400 a hw2:Node ;
+    hw2:worldX 8.357311e-02 ;
+    hw2:worldZ 6.452883e+00 .
+
+hw2:node_42 a hw2:Node ;
+    hw2:worldX 2.193242e+00 ;
+    hw2:worldZ -7.652474e-01 .
+
+hw2:node_43 a hw2:Node ;
+    hw2:worldX 2.148628e+00 ;
+    hw2:worldZ -7.94168e-01 .
+
+hw2:node_44 a hw2:Node ;
+    hw2:worldX 2.368678e+00 ;
+    hw2:worldZ -7.041563e-01 .
+
+hw2:node_45 a hw2:Node ;
+    hw2:worldX 2.461912e+00 ;
+    hw2:worldZ -6.990486e-01 .
+
+hw2:node_46 a hw2:Node ;
+    hw2:worldX 2.294722e+00 ;
+    hw2:worldZ -7.210182e-01 .
+
+hw2:node_47 a hw2:Node ;
+    hw2:worldX 2.756965e+00 ;
+    hw2:worldZ -7.665468e-01 .
+
+hw2:node_48 a hw2:Node ;
+    hw2:worldX 2.73919e+00 ;
+    hw2:worldZ -7.607024e-01 .
+
+hw2:node_49 a hw2:Node ;
+    hw2:worldX 2.491332e+00 ;
+    hw2:worldZ -7.010604e-01 .
+
+hw2:node_5 a hw2:Node ;
+    hw2:worldX 2.866102e+00 ;
+    hw2:worldZ -1.013701e+00 .
+
+hw2:node_50 a hw2:Node ;
+    hw2:worldX 1.815553e+00 ;
+    hw2:worldZ -1.518992e+00 .
+
+hw2:node_51 a hw2:Node ;
+    hw2:worldX 2.559633e+00 ;
+    hw2:worldZ -7.125801e-01 .
+
+hw2:node_52 a hw2:Node ;
+    hw2:worldX 1.774111e+00 ;
+    hw2:worldZ -1.615163e+00 .
+
+hw2:node_53 a hw2:Node ;
+    hw2:worldX 2.444011e+00 ;
+    hw2:worldZ -6.986749e-01 .
+
+hw2:node_54 a hw2:Node ;
+    hw2:worldX 2.047e+00 ;
+    hw2:worldZ -8.927989e-01 .
+
+hw2:node_55 a hw2:Node ;
+    hw2:worldX 2.204754e+00 ;
+    hw2:worldZ -7.588267e-01 .
+
+hw2:node_56 a hw2:Node ;
+    hw2:worldX 2.570389e+00 ;
+    hw2:worldZ -7.152979e-01 .
+
+hw2:node_57 a hw2:Node ;
+    hw2:worldX 2.300073e+00 ;
+    hw2:worldZ -7.193951e-01 .
+
+hw2:node_59 a hw2:Node ;
+    hw2:worldX 2.362822e+00 ;
+    hw2:worldZ -7.050664e-01 .
+
+hw2:node_6 a hw2:Node ;
+    hw2:worldX 2.810776e+00 ;
+    hw2:worldZ -1.01296e+00 .
+
+hw2:node_60 a hw2:Node ;
+    hw2:worldX 2.57182e+00 ;
+    hw2:worldZ -7.156788e-01 .
+
+hw2:node_61 a hw2:Node ;
+    hw2:worldX 2.241596e+00 ;
+    hw2:worldZ -7.408223e-01 .
+
+hw2:node_62 a hw2:Node ;
+    hw2:worldX 2.09587e+00 ;
+    hw2:worldZ -8.383547e-01 .
+
+hw2:node_63 a hw2:Node ;
+    hw2:worldX 2.838002e+00 ;
+    hw2:worldZ -8.032672e-01 .
+
+hw2:node_64 a hw2:Node ;
+    hw2:worldX 2.647586e+00 ;
+    hw2:worldZ -1.533804e+00 .
+
+hw2:node_65 a hw2:Node ;
+    hw2:worldX 2.75633e+00 ;
+    hw2:worldZ -7.66325e-01 .
+
+hw2:node_66 a hw2:Node ;
+    hw2:worldX 2.237666e+00 ;
+    hw2:worldZ -7.425674e-01 .
+
+hw2:node_68 a hw2:Node ;
+    hw2:worldX 2.426282e+00 ;
+    hw2:worldZ -6.989366e-01 .
+
+hw2:node_69 a hw2:Node ;
+    hw2:worldX 2.063327e+00 ;
+    hw2:worldZ -8.727772e-01 .
+
+hw2:node_7 a hw2:Node ;
+    hw2:worldX 2.9803e+00 ;
+    hw2:worldZ -1.035095e+00 .
+
+hw2:node_70 a hw2:Node ;
+    hw2:worldX 2.033313e+00 ;
+    hw2:worldZ -9.113677e-01 .
+
+hw2:node_72 a hw2:Node ;
+    hw2:worldX 2.484524e+00 ;
+    hw2:worldZ -7.004396e-01 .
+
+hw2:node_73 a hw2:Node ;
+    hw2:worldX 2.840277e+00 ;
+    hw2:worldZ -8.045611e-01 .
+
+hw2:node_74 a hw2:Node ;
+    hw2:worldX 2.343236e+00 ;
+    hw2:worldZ -7.086304e-01 .
+
+hw2:node_75 a hw2:Node ;
+    hw2:worldX 2.802685e+00 ;
+    hw2:worldZ -7.851127e-01 .
+
+hw2:node_76 a hw2:Node ;
+    hw2:worldX 2.49423e+00 ;
+    hw2:worldZ -7.013532e-01 .
+
+hw2:node_77 a hw2:Node ;
+    hw2:worldX 1.731966e+00 ;
+    hw2:worldZ -1.798351e+00 .
+
+hw2:node_78 a hw2:Node ;
+    hw2:worldX 2.304541e+00 ;
+    hw2:worldZ -7.180897e-01 .
+
+hw2:node_79 a hw2:Node ;
+    hw2:worldX 2.066778e+00 ;
+    hw2:worldZ -8.688045e-01 .
+
+hw2:node_8 a hw2:Node ;
+    hw2:worldX 2.884124e+00 ;
+    hw2:worldZ -1.01527e+00 .
+
+hw2:node_80 a hw2:Node ;
+    hw2:worldX 1.758661e+00 ;
+    hw2:worldZ -1.654668e+00 .
+
+hw2:node_81 a hw2:Node ;
+    hw2:worldX 2.75633e+00 ;
+    hw2:worldZ -7.66325e-01 .
+
+hw2:node_82 a hw2:Node ;
+    hw2:worldX 1.961855e+00 ;
+    hw2:worldZ -1.060995e+00 .
+
+hw2:node_83 a hw2:Node ;
+    hw2:worldX 1.989816e+00 ;
+    hw2:worldZ -9.864142e-01 .
+
+hw2:node_84 a hw2:Node ;
+    hw2:worldX 2.144196e+00 ;
+    hw2:worldZ -7.97426e-01 .
+
+hw2:node_85 a hw2:Node ;
+    hw2:worldX 2.310516e+00 ;
+    hw2:worldZ -7.164142e-01 .
+
+hw2:node_86 a hw2:Node ;
+    hw2:worldX 2.276374e+00 ;
+    hw2:worldZ -7.270865e-01 .
+
+hw2:node_87 a hw2:Node ;
+    hw2:worldX 2.066674e+00 ;
+    hw2:worldZ -8.689224e-01 .
+
+hw2:node_88 a hw2:Node ;
+    hw2:worldX 2.022917e+00 ;
+    hw2:worldZ -9.267762e-01 .
+
+hw2:node_89 a hw2:Node ;
+    hw2:worldX 2.75633e+00 ;
+    hw2:worldZ -7.66325e-01 .
+
+hw2:node_90 a hw2:Node ;
+    hw2:worldX 2.350139e+00 ;
+    hw2:worldZ -7.072821e-01 .
+
+hw2:node_91 a hw2:Node ;
+    hw2:worldX 2.091705e+00 ;
+    hw2:worldZ -8.424087e-01 .
+
+hw2:node_93 a hw2:Node ;
+    hw2:worldX 2.75633e+00 ;
+    hw2:worldZ -7.66325e-01 .
+
+hw2:node_94 a hw2:Node ;
+    hw2:worldX 2.344364e+00 ;
+    hw2:worldZ -7.084033e-01 .
+
+hw2:node_96 a hw2:Node ;
+    hw2:worldX 1.636981e+00 ;
+    hw2:worldZ -5.479696e-01 .
+
+hw2:node_97 a hw2:Node ;
+    hw2:worldX 1.481727e+00 ;
+    hw2:worldZ -6.083119e-01 .
+
+hw2:node_98 a hw2:Node ;
+    hw2:worldX 2.806222e+00 ;
+    hw2:worldZ -7.867736e-01 .
+
+hw2:node_99 a hw2:Node ;
+    hw2:worldX 1.608371e+00 ;
+    hw2:worldZ -5.547517e-01 .
+
+hw2:node_1 a hw2:Node ;
+    hw2:worldX 5.64979e+00 ;
+    hw2:worldZ 7.544739e+00 .
+
+hw2:node_111 a hw2:Node ;
+    hw2:worldX 2.279883e+00 ;
+    hw2:worldZ -2.616134e+00 .
+
+hw2:node_150 a hw2:Node ;
+    hw2:worldX 2.264825e-01 ;
+    hw2:worldZ 4.363709e-01 .
+
+hw2:node_159 a hw2:Node ;
+    hw2:worldX 2.376038e+00 ;
+    hw2:worldZ -2.027684e+00 .
+
+hw2:node_203 a hw2:Node ;
+    hw2:worldX 1.942203e+00 ;
+    hw2:worldZ -3.04684e+00 .
+
+hw2:node_230 a hw2:Node ;
+    hw2:worldX 6.24697e-01 ;
+    hw2:worldZ -3.776368e-01 .
+
+hw2:node_262 a hw2:Node ;
+    hw2:worldX -1.432925e+00 ;
+    hw2:worldZ 2.426293e+00 .
+
+hw2:node_291 a hw2:Node ;
+    hw2:worldX -1.534092e+00 ;
+    hw2:worldZ 9.879683e-01 .
+
+hw2:node_292 a hw2:Node ;
+    hw2:worldX -1.592671e+00 ;
+    hw2:worldZ 4.880209e+00 .
+
+hw2:node_293 a hw2:Node ;
+    hw2:worldX -1.39523e+00 ;
+    hw2:worldZ 5.339575e+00 .
+
+hw2:node_306 a hw2:Node ;
+    hw2:worldX -4.670781e-01 ;
+    hw2:worldZ 5.273028e+00 .
+
+hw2:node_316 a hw2:Node ;
+    hw2:worldX 2.601777e+00 ;
+    hw2:worldZ -1.878052e+00 .
+
+hw2:node_320 a hw2:Node ;
+    hw2:worldX 1.19185e+00 ;
+    hw2:worldZ 6.248948e+00 .
+
+hw2:node_333 a hw2:Node ;
+    hw2:worldX 2.094184e+00 ;
+    hw2:worldZ 7.130082e+00 .
+
+hw2:node_334 a hw2:Node ;
+    hw2:worldX 2.456562e+00 ;
+    hw2:worldZ 6.785578e+00 .
+
+hw2:node_338 a hw2:Node ;
+    hw2:worldX 3.00865e-01 ;
+    hw2:worldZ -8.286408e-01 .
+
+hw2:node_342 a hw2:Node ;
+    hw2:worldX -1.259912e+00 ;
+    hw2:worldZ 1.379474e+00 .
+
+hw2:node_343 a hw2:Node ;
+    hw2:worldX -1.597941e+00 ;
+    hw2:worldZ 1.439682e+00 .
+
+hw2:node_344 a hw2:Node ;
+    hw2:worldX 1.151516e+00 ;
+    hw2:worldZ 5.129153e+00 .
+
+hw2:node_357 a hw2:Node ;
+    hw2:worldX -2.099705e+00 ;
+    hw2:worldZ 2.983951e+00 .
+
+hw2:node_371 a hw2:Node ;
+    hw2:worldX 3.472201e+00 ;
+    hw2:worldZ 7.942283e+00 .
+
+hw2:node_374 a hw2:Node ;
+    hw2:worldX 3.965349e+00 ;
+    hw2:worldZ 8.024777e+00 .
+
+hw2:node_388 a hw2:Node ;
+    hw2:worldX 1.776601e+00 ;
+    hw2:worldZ 7.228152e+00 .
+
+hw2:node_393 a hw2:Node ;
+    hw2:worldX 1.789354e+00 ;
+    hw2:worldZ 7.72799e+00 .
+
+hw2:node_396 a hw2:Node ;
+    hw2:worldX 4.927058e+00 ;
+    hw2:worldZ 7.750705e+00 .
+
+hw2:node_401 a hw2:Node ;
+    hw2:worldX 5.407913e+00 ;
+    hw2:worldZ 7.61367e+00 .
+
+hw2:node_67 a hw2:Node ;
+    hw2:worldX 2.206153e+00 ;
+    hw2:worldZ -2.645595e+00 .
+
+hw2:zone_kitchen a hw2:RestrictedZone ;
+    hw2:containsGoal false .
+
+hw2:node_117 a hw2:Node ;
+    hw2:worldX 1.112898e+00 ;
+    hw2:worldZ -1.333405e+00 .
+
+hw2:node_173 a hw2:Node ;
+    hw2:worldX 5.748048e-01 ;
+    hw2:worldZ -7.468235e-01 .
+
+hw2:node_240 a hw2:Node ;
+    hw2:worldX -1.035851e+00 ;
+    hw2:worldZ 1.029877e+00 .
+
+hw2:node_249 a hw2:Node ;
+    hw2:worldX -1.44066e+00 ;
+    hw2:worldZ 1.912816e+00 .
+
+hw2:node_252 a hw2:Node ;
+    hw2:worldX -1.237185e+00 ;
+    hw2:worldZ 2.369541e+00 .
+
+hw2:node_261 a hw2:Node ;
+    hw2:worldX -1.603096e+00 ;
+    hw2:worldZ 2.925814e+00 .
+
+hw2:node_265 a hw2:Node ;
+    hw2:worldX -1.547743e+00 ;
+    hw2:worldZ 2.481981e+00 .
+
+hw2:node_279 a hw2:Node ;
+    hw2:worldX -1.714081e+00 ;
+    hw2:worldZ 3.888652e+00 .
+
+hw2:node_303 a hw2:Node ;
+    hw2:worldX -1.458291e+00 ;
+    hw2:worldZ 1.58803e+00 .
+
+hw2:node_310 a hw2:Node ;
+    hw2:worldX 9.614416e-01 ;
+    hw2:worldZ 5.860592e+00 .
+
+hw2:node_319 a hw2:Node ;
+    hw2:worldX 1.726382e+00 ;
+    hw2:worldZ 6.487485e+00 .
+
+hw2:node_321 a hw2:Node ;
+    hw2:worldX 3.247647e-01 ;
+    hw2:worldZ 4.74527e+00 .
+
+hw2:node_339 a hw2:Node ;
+    hw2:worldX 1.365425e-01 ;
+    hw2:worldZ 5.806568e+00 .
+
+hw2:node_345 a hw2:Node ;
+    hw2:worldX 2.943004e+00 ;
+    hw2:worldZ 6.901225e+00 .
+
+hw2:node_347 a hw2:Node ;
+    hw2:worldX 3.042163e+00 ;
+    hw2:worldZ 7.391294e+00 .
+
+hw2:node_366 a hw2:Node ;
+    hw2:worldX 1.206583e-01 ;
+    hw2:worldZ 5.954261e+00 .
+
+hw2:node_386 a hw2:Node ;
+    hw2:worldX 4.446203e+00 ;
+    hw2:worldZ 7.887741e+00 .
+
+hw2:node_92 a hw2:Node ;
+    hw2:worldX 2.045797e+00 ;
+    hw2:worldZ -1.431665e+00 .
+
+hw2:node_11 a hw2:Node ;
+    hw2:worldX 2.282195e+00 ;
+    hw2:worldZ -1.698561e+00 .
+
+hw2:node_115 a hw2:Node ;
+    hw2:worldX 9.79302e-01 ;
+    hw2:worldZ -4.529154e-01 .
+
+hw2:node_118 a hw2:Node ;
+    hw2:worldX 7.631856e-01 ;
+    hw2:worldZ -2.034388e-03 .
+
+hw2:node_228 a hw2:Node ;
+    hw2:worldX -5.95399e-01 ;
+    hw2:worldZ 7.932293e-01 .
+
+hw2:node_243 a hw2:Node ;
+    hw2:worldX -1.130174e+00 ;
+    hw2:worldZ 1.520899e+00 .
+
+hw2:node_307 a hw2:Node ;
+    hw2:worldX -8.467948e-02 ;
+    hw2:worldZ 5.595164e+00 .
+
+hw2:node_308 a hw2:Node ;
+    hw2:worldX 2.694655e-01 ;
+    hw2:worldZ 5.242203e+00 .
+
+hw2:node_309 a hw2:Node ;
+    hw2:worldX 7.395643e-01 ;
+    hw2:worldZ 5.412518e+00 .
+
+hw2:node_313 a hw2:Node ;
+    hw2:worldX 1.29704e+00 ;
+    hw2:worldZ 6.231232e+00 .
+
+hw2:node_0 a hw2:Node ;
+    hw2:worldX 2.24e+00 ;
+    hw2:worldZ -2.75e+00 .
+
+hw2:node_23 a hw2:Node ;
+    hw2:worldX 2.231623e+00 ;
+    hw2:worldZ -1.816863e+00 .
+
+hw2:node_328 a hw2:Node ;
+    hw2:worldX 1.618605e+00 ;
+    hw2:worldZ 6.975731e+00 .
+
+hw2:node_354 a hw2:Node ;
+    hw2:worldX 3.058386e+00 ;
+    hw2:worldZ 6.414721e+00 .
+
+hw2:node_58 a hw2:Node ;
+    hw2:worldX 2.730019e+00 ;
+    hw2:worldZ -2.758654e+00 .
+
+hw2:zone_living a hw2:RestrictedZone ;
+    hw2:containsGoal false .
+
+hw2:node_2 a hw2:Node ;
+    hw2:worldX 2.596161e+00 ;
+    hw2:worldZ -2.399074e+00 .
+
+hw2:node_254 a hw2:Node ;
+    hw2:worldX -1.28723e+00 ;
+    hw2:worldZ 2.86703e+00 .
+
+hw2:node_257 a hw2:Node ;
+    hw2:worldX -9.310115e-01 ;
+    hw2:worldZ 1.780866e+00 .
+
+hw2:node_294 a hw2:Node ;
+    hw2:worldX -9.180599e-01 ;
+    hw2:worldZ 5.488934e+00 .
+
+hw2:node_3 a hw2:Node ;
+    hw2:worldX 2.521566e+00 ;
+    hw2:worldZ -1.90467e+00 .
+
+hw2:node_112 a hw2:Node ;
+    hw2:worldX 1.270952e+00 ;
+    hw2:worldZ -8.590437e-01 .
+
+hw2:node_264 a hw2:Node ;
+    hw2:worldX -1.536288e+00 ;
+    hw2:worldZ 3.42133e+00 .
+
+hw2:node_280 a hw2:Node ;
+    hw2:worldX -1.630774e+00 ;
+    hw2:worldZ 4.381663e+00 .
+
+hw2:node_71 a hw2:Node ;
+    hw2:worldX 3.224703e+00 ;
+    hw2:worldZ -2.83137e+00 .
+
+hw2:node_348 a hw2:Node ;
+    hw2:worldX 3.539075e+00 ;
+    hw2:worldZ 7.446776e+00 .
+
+hw2:node_199 a hw2:Node ;
+    hw2:worldX 3.251701e+00 ;
+    hw2:worldZ -1.24114e+00 .
+
+hw2:node_4 a hw2:Node ;
+    hw2:worldX 2.831756e+00 ;
+    hw2:worldZ -1.51252e+00 .
+
+hw2:node_95 a hw2:Node ;
+    hw2:worldX 1.737957e+00 ;
+    hw2:worldZ -1.037667e+00 .
+
+hw2:node_41 a hw2:Node ;
+    hw2:worldX 2.591935e+00 ;
+    hw2:worldZ -1.238527e+00 .
+
+hw2:node_169 a hw2:Node ;
+    hw2:worldX -9.603533e-02 ;
+    hw2:worldZ 8.184471e-01 .
+
+hw2:node_119 a hw2:Node ;
+    hw2:worldX 1.002122e+00 ;
+    hw2:worldZ 4.371804e-01 .
+
+hw2:node_212 a hw2:Node ;
+    hw2:worldX 1.441616e+00 ;
+    hw2:worldZ 6.756022e-01 .
+
+hw2:node_131 a hw2:Node ;
+    hw2:worldX 6.139727e-01 ;
+    hw2:worldZ 7.523636e-01 .
+
+hw2:node_9 a hw2:Node ;
+    hw2:worldX 2.442526e+00 ;
+    hw2:worldZ -1.198673e+00 .
+

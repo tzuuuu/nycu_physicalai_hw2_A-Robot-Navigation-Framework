@@ -1,0 +1,12 @@
+      case       edges  tree_edges  tree_zone_violations  tree_person_violations  missing_zone_claims  missing_person_claims  extra_claims  contains_goal_ok    names_ok        pass
+     tc_01         157          78           0           0           0           0           0        True        True        True
+     tc_02         401         118           0           0           0           0           0        True        True        True
+     tc_03        1960         900           0           0           0           0           1        True        True        True
+     tc_04          98          37           0           0           0           0           0        True        True        True
+     tc_05         495         202           0           0           0           0           0        True        True        True
+     tc_06         183          62           0           0           0           0           0        True        True        True
+     tc_07        2257         174           0           0           0           0           0        True        True        True
+     tc_08         273         135           0           0           0           0           0        True        True        True
+     tc_09           2           2           0           0           0           0           0        True        True        True
+     tc_10           3           3           0           0           0           0           0        True        True        True
+10 of 10 cases pass the independent restricted-zone / personal-space check.

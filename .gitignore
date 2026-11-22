@@ -5,7 +5,12 @@
 replica_v1/
 
 # Generated pipeline outputs
-part1_output/
+part1_output/*
+# Submission deliverables are versioned: the map and every case's record.
+!part1_output/map.npz
+!part1_output/tc_*/
+part1_output/tc_*/*
+!part1_output/tc_*/record.ttl
 part2_output/
 
 # Python bytecode cache

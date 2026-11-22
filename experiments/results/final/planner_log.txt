@@ -1,0 +1,20 @@
+tc_01: success=True iterations=156 candidates=157 accepted=78 path=16.11 m time=0.3s
+tc_01 -> part1_output/tc_01/record.ttl
+tc_02: success=True iterations=400 candidates=401 accepted=118 path=21.25 m time=0.4s
+tc_02 -> part1_output/tc_02/record.ttl
+tc_03: success=True iterations=1959 candidates=1960 accepted=900 path=10.36 m time=1.8s
+tc_03 -> part1_output/tc_03/record.ttl
+tc_04: success=True iterations=97 candidates=98 accepted=37 path=9.83 m time=0.1s
+tc_04 -> part1_output/tc_04/record.ttl
+tc_05: success=True iterations=494 candidates=495 accepted=202 path=12.33 m time=0.5s
+tc_05 -> part1_output/tc_05/record.ttl
+tc_06: success=True iterations=182 candidates=183 accepted=62 path=11.96 m time=0.3s
+tc_06 -> part1_output/tc_06/record.ttl
+tc_07: success=True iterations=2256 candidates=2257 accepted=174 path=13.13 m time=2.3s
+tc_07 -> part1_output/tc_07/record.ttl
+tc_08: success=True iterations=272 candidates=273 accepted=135 path=9.53 m time=0.3s
+tc_08 -> part1_output/tc_08/record.ttl
+tc_09: success=True iterations=1 candidates=2 accepted=2 path=0.58 m time=0.2s
+tc_09 -> part1_output/tc_09/record.ttl
+tc_10: success=True iterations=2 candidates=3 accepted=3 path=0.77 m time=0.2s
+tc_10 -> part1_output/tc_10/record.ttl

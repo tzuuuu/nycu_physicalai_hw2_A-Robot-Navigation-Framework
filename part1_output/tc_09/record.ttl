@@ -1,0 +1,47 @@
+@prefix hw2: <http://taica.course/hw2/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+hw2:edge_0 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_2 ;
+    hw2:hasStartNode hw2:node_0 ;
+    hw2:obstacleClearance 5.716835e-01 .
+
+hw2:edge_1 a hw2:Edge,
+        hw2:PathEdge,
+        hw2:RRTTreeEdge ;
+    hw2:hasEndNode hw2:node_1 ;
+    hw2:hasStartNode hw2:node_2 ;
+    hw2:obstacleClearance 3.157672e-01 .
+
+hw2:person_1 a hw2:PersonalSpace .
+
+hw2:person_2 a hw2:PersonalSpace .
+
+hw2:run_tc_09 a hw2:PlanningRun ;
+    hw2:goalObject "door"^^xsd:string ;
+    hw2:hasGoalNode hw2:node_1 ;
+    hw2:hasRootNode hw2:node_0 .
+
+hw2:zone_dining a hw2:RestrictedZone ;
+    hw2:containsGoal false .
+
+hw2:zone_kitchen a hw2:RestrictedZone ;
+    hw2:containsGoal false .
+
+hw2:zone_living a hw2:RestrictedZone ;
+    hw2:containsGoal false .
+
+hw2:node_0 a hw2:Node ;
+    hw2:worldX 3.08e+00 ;
+    hw2:worldZ 3.33e+00 .
+
+hw2:node_1 a hw2:Node ;
+    hw2:worldX 2.731106e+00 ;
+    hw2:worldZ 3.792146e+00 .
+
+hw2:node_2 a hw2:Node ;
+    hw2:worldX 2.931848e+00 ;
+    hw2:worldZ 3.513339e+00 .
+
