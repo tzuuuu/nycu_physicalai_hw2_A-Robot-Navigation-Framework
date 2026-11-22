@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HW2 Robot Navigation Report</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+  :root { --ink:#1d1d1f; --muted:#555; --line:#d0d0d0; --accent:#1f5fa8; --code:#f5f6f8; }
+  body { font-family: "Times New Roman", Georgia, serif; color: var(--ink); background:#fff;
+         font-size: 10.6pt; line-height: 1.42; margin: 0; }
+  h1 { font-size: 19pt; margin: 0 0 2pt; }
+  h2 { font-size: 13.5pt; margin: 16pt 0 5pt; border-bottom: 1.2px solid var(--ink); padding-bottom: 2pt; }
+  h3 { font-size: 11.4pt; margin: 11pt 0 3pt; }
+  p { margin: 4pt 0 6pt; text-align: justify; }
+  .sub { color: var(--muted); margin-bottom: 10pt; }
+  ul, ol { margin: 3pt 0 6pt 16pt; padding: 0; }
+  li { margin: 1.5pt 0; }
+  code { font-family: Menlo, Consolas, monospace; font-size: 8.7pt; background: var(--code); padding: 0 2px; }
+  pre { font-family: Menlo, Consolas, monospace; font-size: 7.9pt; line-height: 1.3; background: var(--code);
+        border: 1px solid var(--line); border-radius: 3px; padding: 6pt 8pt; margin: 4pt 0 8pt;
+        white-space: pre-wrap; page-break-inside: avoid; }
+  table { border-collapse: collapse; width: 100%; margin: 4pt 0 8pt; font-size: 9pt; page-break-inside: avoid; }
+  th, td { border: 1px solid var(--line); padding: 2.5pt 4pt; text-align: center; }
+  th { background: #eef1f5; }
+  td.l, th.l { text-align: left; }
+  tr.best td { background: #e7f3e7; font-weight: bold; }
+  figure { margin: 6pt 0 10pt; text-align: center; page-break-inside: avoid; }
+  figure img { max-width: 100%; }
+  figcaption { font-size: 9pt; color: var(--muted); margin-top: 3pt; text-align: center; }
+  .two { display: flex; gap: 8pt; justify-content: center; }
+  .two img { width: 48%; }
+  .three img { width: 32%; }
+  .grid5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4pt; }
+  .grid5 div { font-size: 8.5pt; text-align: center; }
+  .grid5 img { width: 100%; border: 1px solid var(--line); }
+  .pb { page-break-before: always; }
+  .note { border-left: 3px solid var(--accent); background: #f3f7fc; padding: 4pt 8pt; margin: 6pt 0; }
+</style>
+</head>
+<body>
+
+<h1>Homework 2: A Robot Navigation Framework</h1>
+<div class="sub">Physical AI, Fall 2026 &mdash; constraint-aware semantic navigation with RRT, RDF and SHACL in Replica <code>apartment_0</code></div>
+
+<p>The pipeline turns the semantic 3D scan into a 2D obstacle map (Task 1), selects a free goal point next to the requested
+object, grows an RRT from the start, and decides whether each candidate edge enters the tree by recording its measurements
+in RDF and validating them with the SHACL shape <code>hw2:FeasibleEdgeShape</code> (Tasks 2&ndash;3). With the selected parameters
+(step size 0.50&nbsp;m, goal bias 0.10, clearance threshold &theta;&nbsp;=&nbsp;0.25&nbsp;m) all ten test cases pass the four verifier
+checks, and an independent geometric re-check of the restricted-zone and personal-space conditions also passes for all ten.</p>
+
+<!-- ============================================================ -->
+<h2>1. Map Processing</h2>
+
+<h3>1.1 Filtering choices</h3>
+<p>The scan contains 126,700 points (world metres, <i>y</i> up). The floor lies at <i>y</i>&nbsp;&asymp;&nbsp;&minus;1.56&nbsp;m (median of
+<code>floor</code> points) and the ceiling at &asymp;&nbsp;0.95&nbsp;m. The filter keeps 47,900 points and is applied in four steps:</p>
+<ol>
+  <li><b>Structural classes.</b> <code>ceiling</code> points and the 1,267 unlabelled black points are removed. <code>floor</code> points
+      are removed <i>only</i> when they lie within 0.30&nbsp;m of the floor: the scan labels parts of the kitchen counter and cabinet tops
+      (&asymp;&nbsp;&minus;0.7&nbsp;m) as <code>floor</code>. Dropping them by class alone opened a gap at the counter where the robot later collided.</li>
+  <li><b>Height band.</b> Only points between 0.10&nbsp;m and 1.50&nbsp;m above the floor are kept (1.5&nbsp;m is the height of the Habitat agent).
+      Wall cabinets, ceiling lamps and door lintels lie higher up and cannot be hit. Removing the lintels matters, because they would
+      otherwise seal every doorway in the 2D projection.</li>
+  <li><b>Goal categories are protected near the floor.</b> For the ten requested categories (read from <code>testcases.json</code>),
+      the lower 0.10&nbsp;m bound is waived so that the <code>rug</code>, which lies flat on the floor, stays in the map. The upper bound still applies.</li>
+  <li><b>Outlier removal.</b> Each point is projected to the 500&times;500 grid, and a point is dropped if its 5&times;5 pixel neighbourhood
+      holds fewer than 4 points. This applies to every class, including goal classes. A first version exempted goal classes and kept isolated
+      <code>door</code> points floating in open floor, which created false bottlenecks. The widest start&ndash;goal passage for tc_03/04/08
+      then shrank to 0.17&nbsp;m, and &theta; had to be lowered so far that Habitat collisions followed. Dense objects, including the
+      128-point cooktop, survive the filter.</li>
+</ol>
+<pre># part1_planning/map_processor.py (under the TODO; Chinese comments omitted)
+floor_y = float(np.median(y[is_class("floor")]))
+real_floor = is_class("floor") &amp; (y &lt; floor_y + MISLABELED_FLOOR_M)          # 0.30 m
+structural = real_floor | is_class("ceiling") | np.all(colors == 0, axis=1)
+in_band = (y &gt; floor_y + FLOOR_MARGIN_M) &amp; (y &lt; floor_y + ROBOT_HEIGHT_M)    # 0.10 .. 1.50 m
+keep = ~structural &amp; (in_band | (goal_mask &amp; (y &lt; floor_y + ROBOT_HEIGHT_M)))
+counts = np.zeros((500, 500)); np.add.at(counts, (pz[keep], px[keep]), 1)
+dense = np.rint(uniform_filter(counts, size=5, mode="constant") * 25)[pz, px] &gt;= 4
+keep &amp;= dense
+coords, colors = coords[keep], colors[keep]          # stay aligned, colours unchanged</pre>
+
+<figure class="two three">
+  <img src="figures/map_raw.png" alt="raw scan">
+  <img src="figures/map_clean.png" alt="cleaned map">
+  <img src="figures/map_interior.png" alt="interior mask">
+  <figcaption>Figure 1. Left: raw scan projected top-down. Middle: cleaned obstacle map (<code>part1_output/map.npz</code>).
+  Right: the planner's interior region (light green) and the open space with clearance &ge; 0.40&nbsp;m (darker green) used by the sampler.</figcaption>
+</figure>
+
+<h3>1.2 Map artifacts and limitations that affected planning</h3>
+<ul>
+  <li><b>Sparse, gapped walls.</b> Walls are rows of separate dots with gaps wider than 2&theta;. In the first version the RRT grew
+      <i>through</i> a wall gap and explored the space outside the apartment. The planner now estimates the interior from the map itself:
+      obstacles are dilated by 0.5&nbsp;m to close gaps, the outside is flood-filled from the image border, and the result is dilated back.
+      Random samples, and new nodes produced by steering, must lie inside this region.</li>
+  <li><b>Semantic label noise.</b> Some points labelled <code>cooktop</code> or <code>refrigerator</code> lie several metres from the real
+      object, and the first goal for tc_01 stopped 1.29&nbsp;m from the cooktop. For goal selection, the points of a category are clustered by
+      connected components on the grid, and only clusters holding at least 25% of the largest cluster's points (minimum 15 points) are used.</li>
+  <li><b>Under-represented footprints.</b> In some places the scan shows less than the Habitat mesh: the overhang of the kitchen island and
+      the legs of the dining chairs. Overlaying the Habitat navmesh (used for diagnosis only) showed collisions where the map reported 0.3&nbsp;m
+      of clearance. This is the main reason &theta; cannot be close to the 0.10&nbsp;m agent radius (Section 2.5), and it motivates the
+      open-space-biased sampler (Section 2.2).</li>
+  <li><b>Rug.</b> The rug must stay in the map to be a goal, but the robot can drive over it. The planner therefore excludes the
+      floor-level classes <code>rug</code> and <code>mat</code> from the obstacle set <i>O</i> used for clearance. Without this, the tc_07
+      goal would have to sit at the rug's edge, and routes across the living room would be blocked.</li>
+</ul>
+
+<!-- ============================================================ -->
+<h2>2. Planning Pipeline</h2>
+<p>The <code>main.py</code> TODO block loads the map and <code>ontology/rules.ttl</code>, then calls helpers in
+<code>part1_planning/rrt_planner.py</code>. They live in a separate module so that the parameter-sweep scripts run exactly the same planner;
+the starter <code>main()</code> is unchanged. Every random choice comes from the per-case <code>rng</code> created by the starter code,
+so <code>pixi run -e habitat part1</code> reproduces the records byte for byte (checked by rerunning and comparing all ten files).</p>
+
+<h3>2.1 Semantic goal selection</h3>
+<p>A clearance value is computed at the centre of every grid cell (Section 2.3). Candidate goal cells must lie inside the apartment interior, have
+clearance &ge; &theta;&nbsp;+&nbsp;0.05&nbsp;m, lie outside every personal space, and lie within 0.55&nbsp;m of a point of the requested
+category (robust clusters only, Section 1.2). Candidates are ranked by distance to the object, with a small tie-break toward the start.
+The first candidate that is <i>reachable on the grid</i> is chosen. Reachability is tested with connected components over cells with
+clearance &ge; &theta;&nbsp;+&nbsp;<i>m</i> that avoid personal spaces and every zone not containing that candidate. The margin <i>m</i> is
+tried as 0.10, then 0.05, then 0&nbsp;m, so goals behind a very thin passage are only chosen when nothing else works. Without this,
+tc_06's goal ended up in a pocket the RRT could not reach in 20,000 iterations. Only the scan and the map are used; Habitat is never
+queried for goal selection. The chosen point becomes <code>node_1</code>, the run's <code>hw2:hasGoalNode</code>.</p>
+
+<h3>2.2 RRT and candidate generation</h3>
+<pre># rrt_planner.plan_rrt (condensed)
+for it in range(1, params.max_iterations + 1):                 # max 20 000
+    if rng.random() &lt; params.goal_bias:  sample = goal
+    else:                                sample = pmap.sample_interior(rng, params.open_space_bias)
+    k = argmin(|tree_xy - sample|);  step = min(params.step_size_m, dist)
+    new_xy = tree_xy[k] + (sample - tree_xy[k]) * step / dist
+    if not pmap.is_interior(new_xy): continue                    # steering left the apartment
+    if new_xy == goal:   cand = propose(near_id, goal_node)        # direct connection to the goal node
+    else:                cand = propose(near_id, new_xy)           # new node, measured + SHACL-validated
+    if cand.accepted and |new_xy - goal| &lt;= step:  propose(cand.end, goal_node)
+    ...stop when an edge into the goal node is accepted, then follow parent edges back to the root</pre>
+<p><code>propose()</code> creates the end node, measures the edge, builds a small RDF graph, validates it, and appends the candidate to the
+search record regardless of the outcome. Only accepted candidates are added to the tree's nearest-neighbour set. The sampler draws the goal
+with probability <i>goal_bias</i>. Otherwise it picks a uniform point in the interior; with probability 0.5 that point is restricted to
+<i>open space</i> (cells with clearance &ge; 0.40&nbsp;m). This keeps most tree nodes away from walls and furniture whose footprint the scan
+underestimates. Narrow passages remain reachable because steering from the tree toward far samples still produces nodes in doorways.</p>
+
+<h3>2.3 Measuring a candidate edge</h3>
+<ul>
+  <li><b>Obstacle clearance.</b> The obstacle set <i>O</i> is the set of map points (pixel centres converted to world metres) minus
+      rug/mat, stored in a KD-tree. Following the definition min<sub>p&isin;e, o&isin;O</sub>&Vert;p&minus;o&Vert;, the edge is sampled every
+      1&nbsp;cm, the nearest obstacle of each sample is queried, and the minimum is taken. Half of the sampling step is then subtracted, so the
+      recorded value never overestimates the true minimum.</li>
+  <li><b>Restricted zones (exact).</b> <i>e</i>&nbsp;&cap;&nbsp;poly(<i>z</i>)&nbsp;&ne;&nbsp;&empty; is true if either endpoint lies in the
+      closed polygon (ray casting, with boundary points counted as inside), or if the segment intersects any polygon edge (orientation test,
+      including touching and collinear cases). Every zone hit is recorded with <code>hw2:entersRestrictedZone</code>.
+      <code>containsGoal</code> is the point-in-polygon test of the goal node.</li>
+  <li><b>Personal space (exact).</b> The segment is expressed in the person's frame: &alpha;(t) and &beta;(t) are linear in t. It is split
+      where &alpha;&nbsp;=&nbsp;0, so &rho; is constant (<i>f</i> or <i>b</i>) on each piece. On each piece
+      g(t)&nbsp;=&nbsp;(&alpha;/&rho;)&sup2;&nbsp;+&nbsp;(&beta;/<i>s</i>)&sup2; is a quadratic, minimised in closed form (vertex clamped to the
+      piece). The edge enters the egg if min g&nbsp;&le;&nbsp;1.</li>
+</ul>
+<pre>def segment_enters_personal_space(a, b, person):
+    a0, a1 = ...; b0, b1 = ...                  # alpha(t) = a0 + a1 t,  beta(t) = b0 + b1 t
+    cuts = [0, 1] + ([-a0 / a1] if 0 &lt; -a0 / a1 &lt; 1 else [])
+    for lo, hi in pieces(cuts):
+        rho = person.f if a0 + a1 * (lo + hi) / 2 &gt;= 0 else person.b
+        A = (a1/rho)**2 + (b1/s)**2;  B = 2*(a0*a1/rho**2 + b0*b1/s**2);  C = (a0/rho)**2 + (b0/s)**2
+        ts = [lo, hi] + ([clamp(-B / (2*A), lo, hi)] if A &gt; 0 else [])
+        if min(A*t*t + B*t + C for t in ts) &lt;= 1: return True
+    return False</pre>
+
+<h3>2.4 RDF record and SHACL decision</h3>
+<p>For each candidate, a small data graph is built: the edge with <code>rdf:type hw2:Edge</code> and its <code>obstacleClearance</code>
+(an <code>xsd:double</code>), its <code>entersRestrictedZone</code> and <code>entersPersonalSpace</code> links, the referenced zones with
+their type and <code>containsGoal</code>, and the referenced people with their type. It is validated with
+<code>pyshacl.validate(graph, shacl_graph=rules)</code>. If the graph conforms, the edge is accepted and typed <code>hw2:RRTTreeEdge</code>.
+After the goal is reached, the tree edges from the root to the goal are also typed <code>hw2:PathEdge</code>. The record written to
+<code>part1_output/&lt;case&gt;/record.ttl</code> contains one <code>hw2:PlanningRun</code> (<code>goalObject</code>, root
+<code>node_0</code>, goal <code>node_1</code>), every node created (including the end nodes of rejected candidates), every candidate
+edge with its measurements, and every zone (with exactly one <code>containsGoal</code>) and person, named after their test-case
+<code>id</code>. If no path is found, the record of the search is still written, without any <code>PathEdge</code>.</p>
+<pre># ontology/rules.ttl (under the TODO)
+hw2:FeasibleEdgeShape a sh:NodeShape ; sh:targetClass hw2:Edge ;
+    sh:property [ sh:path hw2:obstacleClearance ; sh:datatype xsd:double ;          # F1
+                  sh:minCount 1 ; sh:maxCount 1 ; sh:minInclusive "0.25"^^xsd:double ] ;
+    sh:property [ sh:path hw2:entersRestrictedZone ; sh:class hw2:RestrictedZone ;  # F2
+                  sh:node hw2:GoalZoneShape ] ;
+    sh:property [ sh:path hw2:entersPersonalSpace ; sh:maxCount 0 ] .               # F3
+hw2:GoalZoneShape a sh:NodeShape ;
+    sh:property [ sh:path hw2:containsGoal ; sh:hasValue true ] .</pre>
+<p>F1 bounds the recorded clearance, using the same <code>xsd:double</code> datatype that the planner writes. F2 requires every zone the
+edge enters to be a <code>RestrictedZone</code> whose <code>containsGoal</code> is <code>true</code>; an edge that enters no zone conforms
+trivially. F3 forbids any personal-space link. The threshold &theta; has a single source: the planner reads it from the
+<code>sh:minInclusive</code> of the <code>obstacleClearance</code> property shape, so the Python side and the SHACL rule cannot disagree.</p>
+
+<h3>2.5 Choice of the clearance threshold &theta; = 0.25 m</h3>
+<p>The Habitat agent is a cylinder with a 0.10&nbsp;m radius, so physically &theta; must exceed 0.10&nbsp;m plus a margin for the gap between
+scan and mesh (Section 1.2). An upper limit comes from the map's bottlenecks. On the final map, the widest start&ndash;goal passage, ignoring
+people and zones, allows at most &theta;&nbsp;=&nbsp;0.26&nbsp;m for tc_07 and 0.29&nbsp;m for tc_03/04/08. The sweep (Section 3.1) confirms
+this window. At &theta;&nbsp;&le;&nbsp;0.20&nbsp;m, paths graze under-scanned furniture and only 40&ndash;67% of runs drive without a
+collision. At &theta;&nbsp;=&nbsp;0.30&nbsp;m, a third of runs fail to pass the corridors, and at 0.35&nbsp;m none succeeds. The value
+0.25&nbsp;m is the largest threshold that keeps every case reachable, giving 0.15&nbsp;m of margin over the agent radius.</p>
+
+<!-- ============================================================ -->
+<h2 class="pb">3. Results and Discussion</h2>
+
+<h3>3.1 Parameter experiments on tc_01&ndash;tc_03</h3>
+<p><b>Design.</b> First, a one-factor-at-a-time sweep around the v1 parameters (step 0.25&nbsp;m, goal bias 0.10, &theta;&nbsp;0.25&nbsp;m):
+step size &isin; {0.10, 0.15, 0.25, 0.35, 0.50, 0.75}, goal bias &isin; {0, 0.05, 0.10, 0.20, 0.30, 0.50}, and
+&theta; &isin; {0.15, 0.20, 0.25, 0.30, 0.35}, each on tc_01&ndash;tc_03 with seeds 0&ndash;4 (225 runs). Second, a confirmation grid
+step &isin; {0.35, 0.50} &times; bias &isin; {0.05, 0.10, 0.20} at &theta;&nbsp;=&nbsp;0.25 with seeds 0&ndash;9 (180 runs). Every run uses the
+same seeding rule as <code>main.py</code>, so each one can be reproduced. Each run is checked for: success; the verifier's structure and
+SHACL-consistency checks; collisions and goal distance when the path is driven with the supplied Habitat navigator; an independent
+dense-sampling check of zone and personal-space violations; and search effort (iterations, candidate edges, rejection rate, path length).
+Script: <code>experiments/param_sweep.py</code>; raw data: <code>experiments/results/sweep/</code>.</p>
+
+<figure>
+  <img src="figures/sweep_oat.png" alt="one-factor sweep">
+  <figcaption>Figure 2. One-factor-at-a-time sweep on tc_01&ndash;tc_03 (15 runs per point). Rates on the left axis; mean candidate edges on the right axis.</figcaption>
+</figure>
+
+<table>
+  <tr><th>step (m)</th><th>bias</th><th>&theta; (m)</th><th>runs</th><th>success</th><th>collision-free</th><th>all checks</th>
+      <th>zone / person violations</th><th>mean candidates (std)</th><th>rejected</th><th>path (m)</th></tr>
+  <tr class="best"><td>0.50</td><td>0.10</td><td>0.25</td><td>30</td><td>1.00</td><td>1.00</td><td>1.00</td><td>0</td><td>468 (611)</td><td>58%</td><td>15.6</td></tr>
+  <tr><td>0.75</td><td>0.10</td><td>0.25</td><td>15</td><td>1.00</td><td>1.00</td><td>1.00</td><td>0</td><td>511 (621)</td><td>60%</td><td>15.9</td></tr>
+  <tr><td>0.35</td><td>0.20</td><td>0.25</td><td>30</td><td>1.00</td><td>1.00</td><td>1.00</td><td>0</td><td>582 (415)</td><td>63%</td><td>15.6</td></tr>
+  <tr><td>0.50</td><td>0.05</td><td>0.25</td><td>30</td><td>1.00</td><td>1.00</td><td>1.00</td><td>0</td><td>602 (635)</td><td>59%</td><td>15.8</td></tr>
+  <tr><td>0.35</td><td>0.10</td><td>0.25</td><td>30</td><td>1.00</td><td>0.97</td><td>0.97</td><td>0</td><td>515 (257)</td><td>57%</td><td>15.4</td></tr>
+  <tr><td>0.50</td><td>0.20</td><td>0.25</td><td>30</td><td>1.00</td><td>0.93</td><td>0.93</td><td>0</td><td>665 (995)</td><td>64%</td><td>15.6</td></tr>
+  <tr><td>0.25 (v1)</td><td>0.10</td><td>0.25</td><td>15</td><td>1.00</td><td>0.93</td><td>0.93</td><td>0</td><td>929 (350)</td><td>57%</td><td>15.9</td></tr>
+  <tr><td>0.10</td><td>0.10</td><td>0.25</td><td>15</td><td>1.00</td><td>0.93</td><td>0.93</td><td>0</td><td>1699 (626)</td><td>53%</td><td>15.9</td></tr>
+  <tr><td>0.25</td><td>0.00</td><td>0.25</td><td>15</td><td>1.00</td><td>0.93</td><td>0.93</td><td>0</td><td>1223 (877)</td><td>49%</td><td>16.4</td></tr>
+  <tr><td>0.25</td><td>0.50</td><td>0.25</td><td>15</td><td>1.00</td><td>0.93</td><td>0.93</td><td>0</td><td>1179 (527)</td><td>75%</td><td>15.6</td></tr>
+  <tr><td>0.25</td><td>0.10</td><td>0.20</td><td>15</td><td>1.00</td><td>0.67</td><td>0.67</td><td>0</td><td>840 (282)</td><td>55%</td><td>16.1</td></tr>
+  <tr><td>0.25</td><td>0.10</td><td>0.15</td><td>15</td><td>1.00</td><td>0.40</td><td>0.40</td><td>0</td><td>739 (511)</td><td>52%</td><td>15.7</td></tr>
+  <tr><td>0.25</td><td>0.10</td><td>0.30</td><td>15</td><td>0.67</td><td>0.67</td><td>0.67</td><td>0</td><td>7155 (9084)</td><td>61%</td><td>18.5</td></tr>
+  <tr><td>0.25</td><td>0.10</td><td>0.35</td><td>15</td><td>0.00</td><td>&ndash;</td><td>0.00</td><td>0</td><td>&ndash; (budget)</td><td>&ndash;</td><td>&ndash;</td></tr>
+</table>
+<p><b>Observations.</b> (i) <i>Step size</i> mostly affects efficiency. Halving it from 0.25 to 0.10&nbsp;m almost doubles the number of
+candidates, and 0.35&ndash;0.75&nbsp;m needs about half the candidates of 0.25&nbsp;m. Larger steps also gave fewer collisions: the paths
+have fewer heading changes, and each node lies further from the obstacles that stopped the previous extension. At 0.75&nbsp;m the gain levels
+off, because long candidates are rejected more often near walls (60% rejected). (ii) <i>Goal bias</i> has a U-shaped effect on effort.
+With bias 0 the tree reaches the goal only by chance (1,223 candidates); 0.05&ndash;0.20 is best; at 0.50 the tree keeps pushing straight
+at walls between the start and goal, so 75% of candidates are rejected and effort rises again. (iii) <i>&theta;</i> controls both safety and
+feasibility, as explained in Section 2.5. No setting produced a zone or personal-space violation or a SHACL inconsistency, because these
+are enforced by the SHACL rules for every candidate. Candidate counts vary widely between seeds (std &asymp; mean), which is why the
+final selection was checked over 10 seeds.</p>
+<div class="note"><b>Selected parameters:</b> step size 0.50&nbsp;m, goal bias 0.10, &theta;&nbsp;=&nbsp;0.25&nbsp;m (plus fixed design
+choices: open-space sampling probability 0.5, 20,000-iteration budget, seed 0). This is the only setting with 30/30 runs passing every check
+in the confirmation grid, and it has the lowest mean effort (468 candidates). It is stored in <code>experiments/best_params.json</code> and
+as the defaults of <code>PlannerParams</code>.</div>
+
+<figure>
+  <img src="figures/sweep_efficiency.png" alt="efficiency">
+  <figcaption>Figure 3. Planning effort (mean iterations) and mean path length in the one-factor sweep.</figcaption>
+</figure>
+
+<h3>3.2 Final routes for all ten test cases</h3>
+<div class="grid5">
+  <div><img src="figures/tc_01_run.png"><br>tc_01 cooktop</div>
+  <div><img src="figures/tc_02_run.png"><br>tc_02 stair</div>
+  <div><img src="figures/tc_03_run.png"><br>tc_03 desk</div>
+  <div><img src="figures/tc_04_run.png"><br>tc_04 lamp</div>
+  <div><img src="figures/tc_05_run.png"><br>tc_05 refrigerator</div>
+  <div><img src="figures/tc_06_run.png"><br>tc_06 sofa</div>
+  <div><img src="figures/tc_07_run.png"><br>tc_07 rug</div>
+  <div><img src="figures/tc_08_run.png"><br>tc_08 rack</div>
+  <div><img src="figures/tc_09_run.png"><br>tc_09 door</div>
+  <div><img src="figures/tc_10_run.png"><br>tc_10 chair</div>
+</div>
+<p style="font-size:9pt;color:#555;text-align:center">Figure 4. Recorded runs, rendered by the verifier: grey = rejected candidates,
+black = tree, red = claimed path, cyan = start, red dot = goal. Restricted zones are green when the record states
+<code>containsGoal true</code> and red otherwise; personal spaces are purple.</p>
+
+<h3>3.3 Verification summary (seed 0, selected parameters)</h3>
+<table>
+  <tr><th rowspan="2">case</th><th rowspan="2" class="l">goal</th><th colspan="3">search record</th><th colspan="3">rejection cause*</th>
+      <th colspan="3">claimed path</th><th colspan="4">part2 verifier</th><th rowspan="2">zone / person<br>(independent)</th></tr>
+  <tr><th>cand.</th><th>tree</th><th>rejected</th><th>F1</th><th>F2</th><th>F3</th><th>edges</th><th>length</th><th>min clr</th>
+      <th>struct.</th><th>rules</th><th>collisions</th><th>goal dist.</th></tr>
+  <tr><td>tc_01</td><td class="l">cooktop</td><td>157</td><td>78</td><td>79</td><td>53</td><td>36</td><td>0</td><td>33</td><td>16.11</td><td>0.26</td><td>PASS</td><td>PASS</td><td>0</td><td>0.50</td><td>PASS</td></tr>
+  <tr><td>tc_02</td><td class="l">stair</td><td>401</td><td>118</td><td>283</td><td>277</td><td>7</td><td>0</td><td>44</td><td>21.25</td><td>0.26</td><td>PASS</td><td>PASS</td><td>0</td><td>0.41</td><td>PASS</td></tr>
+  <tr><td>tc_03</td><td class="l">desk</td><td>1960</td><td>900</td><td>1060</td><td>920</td><td>324</td><td>15</td><td>24</td><td>10.36</td><td>0.25</td><td>PASS</td><td>PASS</td><td>0</td><td>0.24</td><td>PASS</td></tr>
+  <tr><td>tc_04</td><td class="l">lamp</td><td>98</td><td>37</td><td>61</td><td>59</td><td>0</td><td>4</td><td>20</td><td>9.83</td><td>0.25</td><td>PASS</td><td>PASS</td><td>0</td><td>0.24</td><td>PASS</td></tr>
+  <tr><td>tc_05</td><td class="l">refrigerator</td><td>495</td><td>202</td><td>293</td><td>235</td><td>70</td><td>16</td><td>27</td><td>12.33</td><td>0.29</td><td>PASS</td><td>PASS</td><td>0</td><td>0.24</td><td>PASS</td></tr>
+  <tr><td>tc_06</td><td class="l">sofa</td><td>183</td><td>62</td><td>121</td><td>111</td><td>10</td><td>1</td><td>24</td><td>11.96</td><td>0.25</td><td>PASS</td><td>PASS</td><td>0</td><td>0.39</td><td>PASS</td></tr>
+  <tr><td>tc_07</td><td class="l">rug</td><td>2257</td><td>174</td><td>2083</td><td>2067</td><td>29</td><td>0</td><td>30</td><td>13.13</td><td>0.25</td><td>PASS</td><td>PASS</td><td>0</td><td>0.01</td><td>PASS</td></tr>
+  <tr><td>tc_08</td><td class="l">rack</td><td>273</td><td>135</td><td>138</td><td>98</td><td>28</td><td>19</td><td>20</td><td>9.53</td><td>0.25</td><td>PASS</td><td>PASS</td><td>0</td><td>0.27</td><td>PASS</td></tr>
+  <tr><td>tc_09</td><td class="l">door</td><td>2</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>0.58</td><td>0.32</td><td>PASS</td><td>PASS</td><td>0</td><td>0.23</td><td>PASS</td></tr>
+  <tr><td>tc_10</td><td class="l">chair</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td><td>0.77</td><td>0.25</td><td>PASS</td><td>PASS</td><td>0</td><td>0.15</td><td>PASS</td></tr>
+</table>
+<p style="font-size:9pt">*A rejected edge can violate several conditions at once, so the F1&ndash;F3 counts may add up to more than the
+number of rejected edges. Lengths and clearances are in metres; goal distance is the horizontal distance from the stopping point to the nearest
+goal-object box, measured by the verifier (limit 1.00&nbsp;m).</p>
+<p><b>Summary.</b> <code>pixi run -e habitat part2 --no-draw</code> reports <i>10 of 10 cases pass all four</i>. Because the verifier does
+not check items 3 and 4, <code>experiments/check_constraints.py</code> recomputes them independently by sampling every edge every 1&nbsp;cm. It
+finds no tree edge inside a non-goal zone or a personal space, no intersection missing from the record, correct <code>containsGoal</code>
+values, and correct naming in all ten records. In one of the 5,829 recorded edges, the analytic test also reports an intersection that only grazes a zone
+corner; even 1&nbsp;cm sampling misses this, but sampling 10,000 times finer confirms that it is a real intersection. <b>Robustness:</b>
+repeating all ten cases with seeds 0&ndash;4 gives 49 of 50 runs passing every check. The exception is tc_07 with seed 1, which reaches the
+rug but records one collision after an unusually long search (18,179 candidates). Seed 0 is the submitted run.</p>
+
+<h3>3.4 Discussion of representative cases</h3>
+<ul>
+  <li><b>tc_01 (cooktop), goal inside a restricted zone.</b> The goal node lies inside <code>zone_kitchen</code>, so that zone is recorded with
+      <code>containsGoal true</code> (green) and the last path edges enter it legally under F2. The other two zones remain forbidden: 36 rejected
+      candidates entered them. This is the intended behaviour of the zone rule, where a zone may be entered only when the task requires it.</li>
+  <li><b>tc_03 (desk), detour around a person.</b> The person's egg covers the short opening between the living area and the desk room. The
+      tree first fills the living room (900 tree edges, 1,960 candidates, the second-largest search) and then reaches the desk room through the
+      corridor further south. The path is 10.4&nbsp;m long, although the straight-line distance is about 5.4&nbsp;m. Personal space caused
+      only 15 rejections; most rejections were F1 near the dining set.</li>
+  <li><b>tc_07 (rug), narrow start region.</b> The start lies in a hallway with clearance 0.37&nbsp;m whose exits are the map's tightest passages
+      (widest feasible &theta; = 0.26&nbsp;m). 92% of the candidates are rejected by F1 and the search needs 2,257 candidates; this is the case
+      where both the sweep and the robustness check recorded collisions. Because the rug is traversable, the goal can sit on the rug itself
+      (0.01&nbsp;m from its box).</li>
+  <li><b>tc_09 / tc_10 (door, chair).</b> A door and a chair lie within a metre of the start, so the goal is connected after one or two
+      extensions. These short cases mainly test record structure and goal selection: the closest chair cluster that is reachable, and not
+      behind the person, is chosen.</li>
+  <li><b>Unusual routes.</b> RRT paths are not optimal; they zig-zag and can be 1.5&ndash;2&times; longer than the shortest route (tc_02:
+      21&nbsp;m). No smoothing is applied, because every path edge must be a candidate that was validated and recorded. The open-space sampler
+      also deliberately makes routes pass through room centres rather than along walls.</li>
+  <li><b>Development failures.</b> The v1 history in Git records the failures fixed along the way: escaping through wall gaps, noisy goal labels
+      (tc_01 stopped 1.29&nbsp;m from the cooktop), door lintels sealing doorways, stray door points forcing &theta;&nbsp;=&nbsp;0.15&nbsp;m,
+      and the resulting collisions at the kitchen island and the dining chairs.</li>
+</ul>
+
+<!-- ============================================================ -->
+<h2>4. Questions</h2>
+<h3>(a) How do the RRT step size and sampling bias affect the balance between exploration and exploitation?</h3>
+<p>The <b>sampling bias</b> sets the balance directly. A uniform sample pulls the tree toward the largest unexplored Voronoi regions
+(exploration); a goal sample pulls the node nearest the goal straight toward it (exploitation). With no bias, the tree only reaches the goal
+by covering the space, which is reliable but slow (1,223 candidates in our sweep). A moderate bias (0.05&ndash;0.20) finishes the search
+once the tree has found a corridor leading to the goal (about 470&ndash;770 candidates). A high bias (0.50) makes the planner greedy: it keeps
+extending the same nearest node into the same wall or person, those candidates are rejected (75% rejection rate), and exploration of the
+detour needed in cases such as tc_03 is delayed. The resulting paths are also no shorter. A related choice in our planner is the open-space
+bias, which shapes the exploration distribution itself (more samples in open rooms, fewer next to walls).</p>
+<p>The <b>step size</b> sets how far each decision commits. Large steps expand the tree quickly and reach the goal in few iterations
+(exploitation of long straight moves). However, long candidates are more likely to fail the clearance or zone checks near obstacles, and they
+can jump past openings, so the planner relies on sampling to find narrow passages. Small steps explore locally and fit through tight spaces,
+but they need many more nodes to cover the apartment (0.10&nbsp;m took 1,699 candidates versus 468 at 0.50&nbsp;m) and produce
+jagged paths. In our map, with passages around 0.5&ndash;0.6&nbsp;m wide, 0.35&ndash;0.50&nbsp;m gave the best balance; 0.75&nbsp;m gave no
+further improvement because the rejection rate rose. The two parameters interact: a large step with a high bias produces greedy, wall-hugging
+growth, while a small step with a low bias explores thoroughly but slowly.</p>
+
+<h3>(b) What challenges arise when applying this pipeline to a real-world environment?</h3>
+<ul>
+  <li><b>Perception quality.</b> Real scans are noisy and incomplete. We already saw mislabelled points (cabinet tops labelled
+      <code>floor</code>, stray <code>door</code> points), gaps in walls, and missing geometry under overhangs and around thin chair legs.
+      Glass, mirrors and dark surfaces are often absent from the scan altogether. The map must therefore be conservative, and in tight homes
+      a conservative map can leave no feasible path.</li>
+  <li><b>2D abstraction.</b> Projecting to a plane ignores overhangs, table tops at different heights, thresholds, small steps, slopes and
+      floor-level objects such as cables or toys that are below the height band but still block the robot.</li>
+  <li><b>A static world.</b> The pipeline plans once from a fixed map. Real people move, doors open and close, and chairs are pushed back,
+      so personal spaces and restricted zones change over time. Re-planning, tracking and prediction would be needed, and the RDF record
+      would need time stamps.</li>
+  <li><b>Localisation and control error.</b> Even in simulation, small heading truncations and navmesh sliding produced collisions where the
+      map showed 0.2&ndash;0.3&nbsp;m of clearance. A real robot also has odometry drift, latency and non-holonomic constraints, so straight
+      RRT segments with sharp corners may not be executable as planned. A local planner and velocity limits would be needed.</li>
+  <li><b>Semantic grounding and specification.</b> Goals such as "the chair" are ambiguous when several instances exist, and labels can be
+      wrong. Restricted zones and personal-space shapes are hand-specified here; in practice they depend on context, culture and the
+      person's activity.</li>
+  <li><b>Computation and scale.</b> Running a SHACL validation for every candidate is acceptable here (about 1&nbsp;ms per candidate, at most
+      a few thousand candidates), but a real-time planner on a robot computer, over larger maps and richer rule sets, would need incremental
+      validation or rules compiled into code. Keeping the RDF search record also costs storage, although it remains valuable for auditing.</li>
+</ul>
+
+<h2>Appendix: Reproduction</h2>
+<pre>pixi run -e habitat process-map         # part1_output/map.npz
+pixi run -e habitat part1               # part1_output/tc_XX/record.ttl (seed 0)
+pixi run -e habitat part2 --no-draw     # verifier: 10/10 pass all four
+.pixi/envs/habitat/bin/python experiments/check_constraints.py   # independent items 3-4 check
+.pixi/envs/habitat/bin/python experiments/param_sweep.py --stage oat --seeds 5   # sweep
+.pixi/envs/habitat/bin/python experiments/param_sweep.py --stage grid --seeds 10
+.pixi/envs/habitat/bin/python experiments/param_sweep.py --analyze
+.pixi/envs/habitat/bin/python experiments/robustness.py         # seeds 0-4 on all cases</pre>
+<p>Git history: <code>v1-baseline</code> (first complete version), the sweep result commits, the adopted parameters, and
+<code>final-run</code>.</p>
+
+</body>
+</html>
