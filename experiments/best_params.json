@@ -1,0 +1,10 @@
+{
+  "step_size_m": 0.50,
+  "goal_bias": 0.10,
+  "clearance_threshold_m": 0.25,
+  "open_space_bias": 0.5,
+  "max_iterations": 20000,
+  "seed": 0,
+  "selection": "Highest all-checks pass rate on tc_01-tc_03 (30/30 runs over seeds 0-9: success, 0 Habitat collisions, goal reached, SHACL-consistent, 0 independent zone/person violations), then fewest candidate edges (mean 468).",
+  "source": "experiments/results/sweep/sweep_summary.csv"
+}

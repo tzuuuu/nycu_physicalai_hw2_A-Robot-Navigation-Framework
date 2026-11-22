@@ -39,7 +39,8 @@ GOAL_ACCESS_MARGINS_M = (0.10, 0.05, 0.0)
 class PlannerParams:
     # 實作原理：RRT 主要可調參數。clearance 門檻 θ 不在這裡寫死，
     # 而是由 ontology/rules.ttl 讀出，使 Python 量測與 SHACL 判斷使用同一個 θ。
-    step_size_m: float = 0.25          # RRT 每次延伸的最大距離
+    # 預設值為 tc_01–tc_03 參數實驗選出的最佳組合 (見 experiments/best_params.json)
+    step_size_m: float = 0.50          # RRT 每次延伸的最大距離
     goal_bias: float = 0.10            # 以目標點作為取樣點的機率
     max_iterations: int = 20000        # 最多取樣次數
     clearance_m: float = 0.20          # θ，由 rules.ttl 覆寫
@@ -453,7 +454,8 @@ def measure_edge(pmap: PlanningMap, case: TestCase, a, b, params: PlannerParams)
 def plan_rrt(pmap: PlanningMap, case: TestCase, rng, rules_graph: Graph,
              params: PlannerParams) -> PlanResult:
     # 實作原理 (RRT)：
-    #   tree <- {start}；每次迭代以機率 goal_bias 取目標點、否則在地圖範圍內均勻取樣 (皆用 rng)；
+    #   tree <- {start}；每次迭代以機率 goal_bias 取目標點、否則在室內區域取樣
+    #   (以機率 open_space_bias 偏向開闊空間)，所有隨機選擇皆來自 rng；
     #   找樹上最近節點，往取樣點延伸至多 step_size 產生候選邊；
     #   量測 -> 寫成 RDF -> SHACL 驗證；通過才加入樹 (RRTTreeEdge)。
     #   每個新節點若距目標 <= step_size，再嘗試一條直連目標的候選邊；成功即回溯得到路徑。
