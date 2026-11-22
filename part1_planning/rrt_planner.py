@@ -12,12 +12,11 @@ from typing import Dict, List, Optional, Tuple
 import numpy as np
 import pyshacl
 from rdflib import RDF, XSD, Graph, Literal, Namespace
-from scipy.ndimage import distance_transform_edt, label
+from scipy.ndimage import label
 from scipy.spatial import cKDTree
-from matplotlib.path import Path as MplPath
 
 from scene import PROJECTION, load_map, pixel_to_world, semantic_color, world_to_pixel
-from testcase import PersonalSpace, RestrictedZone, TestCase
+from testcase import PersonalSpace, TestCase
 
 HW2 = Namespace("http://taica.course/hw2/ontology#")
 SH = Namespace("http://www.w3.org/ns/shacl#")
@@ -209,6 +208,26 @@ def point_in_polygon(p, polygon) -> bool:
     return inside
 
 
+def points_in_polygon(pts: np.ndarray, polygon) -> np.ndarray:
+    # 實作原理：point_in_polygon 的向量化版本 (射線法)，供目標選擇時一次判斷所有格點。
+    # 只依賴 numpy，避免使用未在 pixi.toml 宣告、且各平台版本不同的 matplotlib。
+    x, z = pts[:, 0], pts[:, 1]
+    inside = np.zeros(len(pts), dtype=bool)
+    on_edge = np.zeros(len(pts), dtype=bool)
+    n = len(polygon)
+    for i in range(n):
+        (x1, z1), (x2, z2) = polygon[i], polygon[(i + 1) % n]
+        cross = (x2 - x1) * (z - z1) - (z2 - z1) * (x - x1)
+        on_edge |= ((np.abs(cross) <= 1e-12) &
+                    (np.minimum(x1, x2) - 1e-12 <= x) & (x <= np.maximum(x1, x2) + 1e-12) &
+                    (np.minimum(z1, z2) - 1e-12 <= z) & (z <= np.maximum(z1, z2) + 1e-12))
+        if z1 != z2:
+            straddle = (z1 > z) != (z2 > z)
+            x_cross = x1 + (z - z1) * (x2 - x1) / (z2 - z1)
+            inside ^= straddle & (x < x_cross)
+    return inside | on_edge
+
+
 def segment_enters_polygon(a, b, polygon) -> bool:
     # 實作原理：e ∩ poly(z) ≠ ∅ 等價於「任一端點在多邊形內」或「線段與任一邊相交」。
     if point_in_polygon(a, polygon) or point_in_polygon(b, polygon):
@@ -288,9 +307,8 @@ def select_goal(pmap: PlanningMap, case: TestCase, params: PlannerParams
         beta = -dx * math.sin(phi) + dz * math.cos(phi)
         rho = np.where(alpha >= 0, person.f, person.b)
         in_person |= (alpha / rho) ** 2 + (beta / person.s) ** 2 <= 1.0
-    zone_masks = {z.id: MplPath(z.polygon).contains_points(grid_pts, radius=1e-9)
-                  .reshape(n, n) | MplPath(z.polygon).contains_points(grid_pts, radius=-1e-9)
-                  .reshape(n, n) for z in case.restricted_zones}
+    zone_masks = {z.id: points_in_polygon(grid_pts, z.polygon).reshape(n, n)
+                  for z in case.restricted_zones}
 
     free = clear >= params.clearance_m
     candidate = (free & pmap.interior & (clear >= params.clearance_m + params.goal_extra_clearance_m)

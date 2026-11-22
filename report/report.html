@@ -404,7 +404,15 @@ pixi run -e habitat part2 --no-draw     # verifier: 10/10 pass all four
 .pixi/envs/habitat/bin/python experiments/param_sweep.py --stage oat --seeds 5   # sweep
 .pixi/envs/habitat/bin/python experiments/param_sweep.py --stage grid --seeds 10
 .pixi/envs/habitat/bin/python experiments/param_sweep.py --analyze
-.pixi/envs/habitat/bin/python experiments/robustness.py         # seeds 0-4 on all cases</pre>
+.pixi/envs/habitat/bin/python experiments/robustness.py         # seeds 0-4 on all cases
+.pixi/envs/habitat/bin/python experiments/class_filter_stats.py # Table 1
+.pixi/envs/habitat/bin/python experiments/audit_compliance.py   # 42 checks of Sections 3-5</pre>
+<p><code>experiments/audit_compliance.py</code> checks every requirement of Sections 3&ndash;5 that can be tested by a program,
+against the files that are submitted. It confirms that the supplied schema, structural rules and verifier are unmodified; that the map is
+aligned, keeps original colours and contains all goal categories; that synthetic edges exercise F1&ndash;F3 as intended (including a
+clearance exactly at &theta;); that every record has the required contents, explicit types, id-based names, one <code>containsGoal</code>
+per zone, a root at the supplied start, a valid path chain ending at the goal node, and recorded decisions that agree with the rules; that
+records reproduce byte for byte; and that the package layout is complete. All 42 checks pass.</p>
 <p>Git history: <code>v1-baseline</code> (first complete version), the sweep result commits, the adopted parameters, and
 <code>final-run</code>.</p>
 
