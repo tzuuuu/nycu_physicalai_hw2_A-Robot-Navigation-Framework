@@ -55,8 +55,10 @@ def configs(stage: str):
                        cfg) if key not in seen else (None, None)
                 seen.add(key)
     elif stage == "grid":
-        for step in (0.25, 0.35, 0.50):
-            for bias in (0.10, 0.20, 0.30):
+        # 單因子結果中 step 0.35/0.50、bias 0.05–0.20 表現最好，θ 只有 0.25 同時兼顧
+        # 可達性與零碰撞，因此在此區域做組合確認 (並用更多種子檢查穩定性)。
+        for step in (0.35, 0.50):
+            for bias in (0.05, 0.10, 0.20):
                 for theta in (0.25,):
                     yield "grid", {"step_size_m": step, "goal_bias": bias,
                                    "clearance_m": theta}
@@ -126,6 +128,11 @@ def analyze(csv_paths):
     def b(v):
         return str(v) == "True"
 
+    # 相同 (參數, case, seed) 只計一次 (oat 與 grid 階段可能重複跑到同一組合)
+    unique = {}
+    for r in rows:
+        unique[(r["step_size_m"], r["goal_bias"], r["clearance_m"], r["case"], r["seed"])] = r
+    rows = list(unique.values())
     groups = {}
     for r in rows:
         key = (f(r["step_size_m"]), f(r["goal_bias"]), f(r["clearance_m"]))
