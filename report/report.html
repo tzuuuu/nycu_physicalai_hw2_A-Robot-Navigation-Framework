@@ -88,6 +88,40 @@ coords, colors = coords[keep], colors[keep]          # stay aligned, colours unc
   Right: the planner's interior region (light green) and the open space with clearance &ge; 0.40&nbsp;m (darker green) used by the sampler.</figcaption>
 </figure>
 
+<p><b>Effect of each step per class.</b> Table 1 lists how many points each filtering step removes from each class
+(<code>experiments/class_filter_stats.py</code>; the full table with all 45 classes is in
+<code>experiments/results/class_filter_stats.md</code>). The height cut removes the most points (28,481). These are almost all the upper
+parts of walls, windows, blinds and wall cabinets, and walls still keep 17,349 points, so no room outline is lost. The outlier filter removes
+only 385 points (0.3%), so it does not thin out real furniture. All ten goal classes remain represented. The lowest retention is
+<code>lamp</code> (41%, ceiling lamps removed while floor lamps remain) and <code>door</code> (67%, lintels removed). The 402 kept
+<code>floor</code> points lie 0.30&ndash;1.33&nbsp;m above the floor and are the mislabelled counter and cabinet tops that must stay as obstacles.</p>
+<table>
+  <tr><th class="l">class</th><th>raw</th><th>class removal</th><th>too low</th><th>too high</th><th>outlier</th><th>kept</th><th>kept %</th></tr>
+  <tr><td class="l">wall</td><td>33917</td><td>0</td><td>1183</td><td>15351</td><td>34</td><td>17349</td><td>51%</td></tr>
+  <tr><td class="l">ceiling</td><td>26465</td><td>26465</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0%</td></tr>
+  <tr><td class="l">floor</td><td>20280</td><td>19857</td><td>0</td><td>0</td><td>21</td><td>402</td><td>2%</td></tr>
+  <tr><td class="l">door &#9733;</td><td>8554</td><td>0</td><td>0</td><td>2809</td><td>37</td><td>5708</td><td>67%</td></tr>
+  <tr><td class="l">window</td><td>5405</td><td>0</td><td>0</td><td>2732</td><td>3</td><td>2670</td><td>49%</td></tr>
+  <tr><td class="l">blinds</td><td>5076</td><td>0</td><td>0</td><td>2471</td><td>0</td><td>2605</td><td>51%</td></tr>
+  <tr><td class="l">chair &#9733;</td><td>3533</td><td>0</td><td>0</td><td>0</td><td>78</td><td>3455</td><td>98%</td></tr>
+  <tr><td class="l">wall-cabinet</td><td>2906</td><td>0</td><td>0</td><td>2640</td><td>0</td><td>266</td><td>9%</td></tr>
+  <tr><td class="l">base-cabinet</td><td>2602</td><td>0</td><td>218</td><td>0</td><td>2</td><td>2382</td><td>92%</td></tr>
+  <tr><td class="l">shower-stall</td><td>1851</td><td>0</td><td>457</td><td>488</td><td>1</td><td>905</td><td>49%</td></tr>
+  <tr><td class="l">rug &#9733;</td><td>1806</td><td>0</td><td>0</td><td>0</td><td>57</td><td>1749</td><td>97%</td></tr>
+  <tr><td class="l">(unlabelled)</td><td>1267</td><td>1267</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0%</td></tr>
+  <tr><td class="l">sofa &#9733;</td><td>1182</td><td>0</td><td>0</td><td>0</td><td>16</td><td>1166</td><td>99%</td></tr>
+  <tr><td class="l">refrigerator &#9733;</td><td>861</td><td>0</td><td>0</td><td>195</td><td>4</td><td>662</td><td>77%</td></tr>
+  <tr><td class="l">stair &#9733;</td><td>816</td><td>0</td><td>0</td><td>0</td><td>50</td><td>766</td><td>94%</td></tr>
+  <tr><td class="l">mat</td><td>393</td><td>0</td><td>364</td><td>0</td><td>0</td><td>29</td><td>7%</td></tr>
+  <tr><td class="l">desk &#9733;</td><td>380</td><td>0</td><td>0</td><td>0</td><td>31</td><td>349</td><td>92%</td></tr>
+  <tr><td class="l">lamp &#9733;</td><td>376</td><td>0</td><td>0</td><td>222</td><td>1</td><td>153</td><td>41%</td></tr>
+  <tr><td class="l">rack &#9733;</td><td>259</td><td>0</td><td>0</td><td>6</td><td>7</td><td>246</td><td>95%</td></tr>
+  <tr><td class="l">cooktop &#9733;</td><td>132</td><td>0</td><td>0</td><td>0</td><td>2</td><td>130</td><td>98%</td></tr>
+  <tr><td class="l">other 25 classes</td><td>8639</td><td>0</td><td>123</td><td>1567</td><td>41</td><td>6908</td><td>80%</td></tr>
+  <tr><th class="l">total</th><th>126700</th><th>47589</th><th>2345</th><th>28481</th><th>385</th><th>47900</th><th>38%</th></tr>
+</table>
+<p style="font-size:9pt;color:#555;text-align:center;margin-top:-4pt">Table 1. Points removed per class by each filtering step (&#9733; = goal class of a test case).</p>
+
 <h3>1.2 Map artifacts and limitations that affected planning</h3>
 <ul>
   <li><b>Sparse, gapped walls.</b> Walls are rows of separate dots with gaps wider than 2&theta;. In the first version the RRT grew
