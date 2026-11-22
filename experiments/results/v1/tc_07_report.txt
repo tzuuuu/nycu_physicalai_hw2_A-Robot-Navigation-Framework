@@ -1,0 +1,25 @@
+tc_07
+========================================================================
+
+[1] record structure ............................................... PASS
+      A run to 'rug': 1245 candidates, 243 kept, and a claimed path of 50 edges from the root node.
+
+[2] declared rules ................................................. PASS
+      All 243 kept edges satisfy ontology/rules.ttl, and the 1002 candidates it rejects were all left out of the tree.
+
+[5] collision-free driving ......................................... PASS
+      0 collisions over 1530 steps driving the claimed path of 51 points (the limit is 0).
+
+[6] target reached ................................................. PASS
+      Stopped 0.00 m from the nearest rug (the limit is 1.00 m).
+
+------------------------------------------------------------------------
+This result is not your grade for this case.
+
+The verifier reads your record. It checks that the record is well
+formed, that it agrees with the rules you wrote in ontology/rules.ttl,
+and that the claimed path drives. It does not check whether the zones
+and people your edges recorded are the ones they really entered.
+
+Items 3 (restricted zone) and 4 (personal space) check that, 
+and both are only checked during grading.

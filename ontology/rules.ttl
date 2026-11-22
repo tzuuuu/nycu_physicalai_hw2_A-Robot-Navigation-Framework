@@ -8,3 +8,49 @@
 #   F2: restricted zones
 #   F3: personal space
 
+
+# 實作原理：
+# 以一個 sh:NodeShape 鎖定所有 hw2:Edge (每個候選邊)，用三個 property shape 表達可行性政策：
+#   F1：hw2:obstacleClearance 必須存在且為 xsd:double，並 >= 門檻 θ (sh:minInclusive)。
+#       θ 以 "..."^^xsd:double 撰寫，與 Python 端記錄的 xsd:double 型別一致，
+#       planner 也直接從本檔讀取此 θ，確保兩邊門檻唯一且一致。
+#   F2：hw2:entersRestrictedZone 的每個值都必須是 hw2:RestrictedZone，且該區域
+#       hw2:containsGoal 為 true (sh:node 巢狀檢查)；沒有進入任何區域則自然通過。
+#   F3：hw2:entersPersonalSpace 不允許有任何值 (sh:maxCount 0)。
+hw2:FeasibleEdgeShape
+    a sh:NodeShape ;
+    sh:targetClass hw2:Edge ;
+
+    # F1: obstacle clearance
+    sh:property [
+        sh:path hw2:obstacleClearance ;
+        sh:datatype xsd:double ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:minInclusive "0.25"^^xsd:double ;
+        sh:message "F1: the edge's obstacle clearance is below the threshold."@en ;
+    ] ;
+
+    # F2: restricted zones
+    sh:property [
+        sh:path hw2:entersRestrictedZone ;
+        sh:class hw2:RestrictedZone ;
+        sh:node hw2:GoalZoneShape ;
+        sh:message "F2: the edge enters a restricted zone that does not contain the goal."@en ;
+    ] ;
+
+    # F3: personal space
+    sh:property [
+        sh:path hw2:entersPersonalSpace ;
+        sh:maxCount 0 ;
+        sh:message "F3: the edge enters a person's personal space."@en ;
+    ] .
+
+# 輔助形狀：區域必須宣告 containsGoal = true 才允許被進入。
+hw2:GoalZoneShape
+    a sh:NodeShape ;
+    sh:property [
+        sh:path hw2:containsGoal ;
+        sh:hasValue true ;
+        sh:message "F2: the restricted zone does not contain the goal."@en ;
+    ] .

@@ -56,6 +56,35 @@ def main():
         #   - SHACL constraints such as sh:datatype are sensitive to the datatype of a
         #     literal. In Turtle, an unquoted 0.25 denotes an xsd:decimal, whereas
         #     "0.25"^^xsd:double denotes an xsd:double.
+
+        # 實作原理：
+        # 1. 讀入 map.npz 建立障礙點 KD-tree，並讀入 ontology/rules.ttl；
+        #    clearance 門檻 θ 直接從 rules.ttl 的 sh:minInclusive 取得，確保與 SHACL 一致。
+        # 2. 依目標類別的語意點雲選出附近、可達且 clearance 足夠的自由點作為目標節點。
+        # 3. 以 rng 驅動 RRT：取樣 (含 goal bias) -> 最近節點 -> 依 step size 延伸 ->
+        #    量測 clearance / 限制區域 / 個人空間 -> 寫成小 RDF 圖 -> pyshacl 驗證 ->
+        #    通過才加入樹；所有候選邊 (含被拒絕者) 都保留。
+        # 4. 到達目標後回溯父節點得到路徑 (PathEdge)，輸出完整 record.ttl；
+        #    找不到路徑時仍寫出已產生的搜尋紀錄，不偽造路徑。
+        #    (詳細實作見 part1_planning/rrt_planner.py，該模組可被參數實驗重用。)
+        from rdflib import Graph as _Graph
+        import rrt_planner
+
+        if "_pmap" not in locals():
+            _pmap = rrt_planner.PlanningMap(map_path)
+            _rules = _Graph().parse(paths.ONTOLOGY_RULES, format="turtle")
+            _params = rrt_planner.PlannerParams(
+                clearance_m=rrt_planner.clearance_threshold_from_rules(_rules))
+        try:
+            _result = rrt_planner.plan_rrt(_pmap, case, rng, _rules, _params)
+        except ValueError as problem:
+            print(f"{case.id}: planning could not start: {problem}")
+        else:
+            rrt_planner.build_record(case, _result).serialize(record_path, format="turtle")
+            _s = _result.stats
+            print(f"{case.id}: success={_s['success']} iterations={_s['iterations']} "
+                  f"candidates={_s['candidates']} accepted={_s['accepted']} "
+                  f"path={_s['path_length_m']:.2f} m time={_s['planning_time_s']:.1f}s")
         # END
     
         print(f"{case.id} -> {record_path}" if os.path.exists(record_path)

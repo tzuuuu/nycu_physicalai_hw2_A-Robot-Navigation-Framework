@@ -1,0 +1,25 @@
+tc_10
+========================================================================
+
+[1] record structure ............................................... PASS
+      A run to 'chair': 3 candidates, 3 kept, and a claimed path of 2 edges from the root node.
+
+[2] declared rules ................................................. PASS
+      All 3 kept edges satisfy ontology/rules.ttl, and the 0 candidates it rejects were all left out of the tree.
+
+[5] collision-free driving ......................................... PASS
+      0 collisions over 184 steps driving the claimed path of 3 points (the limit is 0).
+
+[6] target reached ................................................. PASS
+      Stopped 0.18 m from the nearest chair (the limit is 1.00 m).
+
+------------------------------------------------------------------------
+This result is not your grade for this case.
+
+The verifier reads your record. It checks that the record is well
+formed, that it agrees with the rules you wrote in ontology/rules.ttl,
+and that the claimed path drives. It does not check whether the zones
+and people your edges recorded are the ones they really entered.
+
+Items 3 (restricted zone) and 4 (personal space) check that, 
+and both are only checked during grading.
