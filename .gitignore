@@ -3,3 +3,6 @@ report/
 
 # macOS metadata
 .DS_Store
+
+# Claude Code local settings
+.claude/
