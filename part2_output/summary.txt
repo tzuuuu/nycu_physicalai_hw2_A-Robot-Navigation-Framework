@@ -1,0 +1,21 @@
+case      record structure  declared rules  collision-free driving  target reached
+------------------------------------------------------------------------------------
+tc_01     PASS              PASS            PASS                    PASS
+tc_02     PASS              PASS            PASS                    PASS
+tc_03     PASS              PASS            PASS                    PASS
+tc_04     PASS              PASS            PASS                    PASS
+tc_05     PASS              PASS            PASS                    PASS
+tc_06     PASS              PASS            PASS                    PASS
+tc_07     PASS              PASS            PASS                    PASS
+tc_08     PASS              PASS            PASS                    PASS
+tc_09     PASS              PASS            PASS                    PASS
+tc_10     PASS              PASS            PASS                    PASS
+
+10 of 10 cases pass all four.
+
+Check each case's report.txt as well: it can carry warnings (lines
+starting with "Note:") that this table does not show.
+
+This is not your grade. Passing here means your record agrees with the
+rules you wrote. Items 3 (restricted zone) and 4 (personal space)
+are checked during grading, against the test case's own geometry.

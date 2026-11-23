@@ -1,24 +1,5 @@
-# Pixi-managed environment (large, machine-specific)
-.pixi/
+# Report folder is kept local only
+report/
 
-# Downloaded scene dataset (fetched via `pixi run -e habitat fetch-replica`)
-replica_v1/
-
-# Generated pipeline outputs
-part1_output/*
-# Submission deliverables are versioned: the map and every case's record.
-!part1_output/map.npz
-!part1_output/tc_*/
-part1_output/tc_*/*
-!part1_output/tc_*/record.ttl
-part2_output/
-
-# Python bytecode cache
-__pycache__/
-*.pyc
-
-# macOS
+# macOS metadata
 .DS_Store
-
-# Temporary files written by the parameter experiments
-experiments/tmp/
